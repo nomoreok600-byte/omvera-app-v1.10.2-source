@@ -1,0 +1,39 @@
+<!-- LIVE-SHAPE fixture (NOT live-captured): HentaiDB's /comics page
+     403s behind its bot wall from this VM (verified 2026-12-02: the
+     /comics page answered a Cloudflare challenge page on 4 of 5
+     tries, then 403), so no live HTML could be captured. This file
+     is hand-written in the live shape the parser expects, from what
+     the code knows about the site (extractHentaidbList, verified
+     2026-11-08): entries /comics/<slug>-n<id>, cover images on
+     /cm/n<id>/, tag links /comics?tag=<slug>, "N pages" counts.
+     It proves the Worker parser + Dart client handle the shape; it
+     does NOT prove the live page looks like this — the user-phone
+     Worker test is that proof. -->
+<html><body>
+<div class="comics-grid">
+<div class="comic-card">
+<a href="/comics/don-t-make-a-sound-n694973"><img src="https://hentaidb.xyz/cm/n694973/cover.jpg" alt="Don't Make a Sound"></a>
+<h3><a href="/comics/don-t-make-a-sound-n694973">Don't Make a Sound</a></h3>
+<div class="tags"><a href="/comics?tag=anal">Anal</a><a href="/comics?tag=big-breasts">Big Breasts</a></div>
+<span>32 pages</span>
+</div>
+<div class="comic-card">
+<a href="/comics/midnight-train-n694971"><img src="https://hentaidb.xyz/cm/n694971/cover.jpg" alt="Midnight Train"></a>
+<h3><a href="/comics/midnight-train-n694971">Midnight Train</a></h3>
+<div class="tags"><a href="/comics?tag=public">Public</a></div>
+<span>24 pages</span>
+</div>
+<div class="comic-card">
+<a href="/comics/summer-homework-n694965"><img src="https://hentaidb.xyz/cm/n694965/cover.jpg" alt="Summer Homework"></a>
+<h3><a href="/comics/summer-homework-n694965">Summer Homework</a></h3>
+<div class="tags"><a href="/comics?tag=schoolgirl-uniform">Schoolgirl Uniform</a><a href="/comics?tag=romance">Romance</a></div>
+<span>18 pages</span>
+</div>
+<div class="comic-card">
+<a href="/comics/the-new-neighbor-n694950"><img src="https://hentaidb.xyz/cm/n694950/cover.jpg" alt="The New Neighbor"></a>
+<h3><a href="/comics/the-new-neighbor-n694950">The New Neighbor</a></h3>
+<div class="tags"><a href="/comics?tag=vanilla">Vanilla</a></div>
+<span>27 pages</span>
+</div>
+</div>
+</body></html>

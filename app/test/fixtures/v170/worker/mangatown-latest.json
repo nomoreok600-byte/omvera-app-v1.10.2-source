@@ -1,0 +1,284 @@
+{
+ "op": "latest",
+ "source": "mangatown",
+ "page": 1,
+ "count": 30,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 94434,
+ "json_bytes": 9522,
+ "fetch_ms": 0,
+ "parse_ms": 8.57,
+ "items": [
+  {
+   "title": "Ao no Orchestra",
+   "url": "https://www.mangatown.com/manga/ao_no_orchestra/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/29379/ocover.jpg?token=f1ff6911ad13e02d4cf96820cf21d614121cae18&ttl=1796259600&v=1796174411",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Jitsu wa Ore, Saikyou deshita?",
+   "url": "https://www.mangatown.com/manga/jitsu_wa_ore_saikyou_deshita/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/31955/ocover.jpg?token=6b7306fe68524f607b95cd652740ac34abbb25bf&ttl=1796259600&v=1567066026",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Toy Daddy",
+   "url": "https://www.mangatown.com/manga/toy_daddy/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/47565/ocover.jpg?token=f75b31c03502f5a97094ffc0d33415b99705061a&ttl=1796259600&v=1796174127",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Isekai Man Chikin -HP 1 no Mama de S...",
+   "url": "https://www.mangatown.com/manga/isekai_man_chikin_hp_1_no_mama_de_saikyou_saisoku_danjon_kouryaku/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/32639/ocover.jpg?token=5f52e7f1d8f3c67c3440ded3b3ea87626bdfb3c6&ttl=1796259600&v=1796173511",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "If You Want a Cheeky Sorceress",
+   "url": "https://www.mangatown.com/manga/if_you_want_a_cheeky_sorceress/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/48993/ocover.jpg?token=ac2e4e1e5f3749600416d84bd69730fcea9e2b17&ttl=1796259600&v=1796173300",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tonikaku Cawaii",
+   "url": "https://www.mangatown.com/manga/tonikaku_cawaii_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/29319/ocover.jpg?token=858765e4d564b7fa40887ad145f52225e4754cca&ttl=1796259600&v=1796172916",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Last Boss Shoujo Akari - Watashi Yor...",
+   "url": "https://www.mangatown.com/manga/last_boss_shoujo_akari_watashi_yori_tsuyoi_yatsu_ni_ai_ni_gendai_ni_iku/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/46894/ocover.jpg?token=960ebe465ff7f0b57fffaaff04215e39fdfa1c4a&ttl=1796259600&v=1796172334",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Don’t Act Like We’re Strangers",
+   "url": "https://www.mangatown.com/manga/don_t_act_like_we_re_strangers/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49053/ocover.jpg?token=21a3bb7a98152d6351994a8fb369e2678d452a68&ttl=1796259600&v=1796172015",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Blue Lock",
+   "url": "https://www.mangatown.com/manga/blue_lock_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/32439/ocover.jpg?token=decd63485fba39566c058ddd0002b076d767101b&ttl=1796259600&v=1796148912",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Became the First Prince: Legend of...",
+   "url": "https://www.mangatown.com/manga/i_became_the_first_prince_legend_of_sword_s_song_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/47540/ocover.jpg?token=1065dd52d4c64a52df2ed074f8665d43545ba19f&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Teiichi no Kuni",
+   "url": "https://www.mangatown.com/manga/teiichi_no_kuni/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/8877/ocover.jpg?token=d653099bb2251e4a349afc424656404917345b8f&ttl=1796259600&v=1579418426",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Acting Gangster",
+   "url": "https://www.mangatown.com/manga/acting_gangster/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49092/ocover.jpg?token=a7dce4854bc516701110169b1aa32eda8e3af413&ttl=1796259600&v=1796109096",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Beastly Margrave Is Hopelessly i...",
+   "url": "https://www.mangatown.com/manga/the_beastly_margrave_is_hopelessly_in_love_with_his_beloved_wife/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49090/ocover.jpg?token=99c0fbc07f4dde3be2082ada08631925e66dd626&ttl=1796259600&v=1796106514",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Strongest Family Has Arrived!",
+   "url": "https://www.mangatown.com/manga/the_strongest_family_has_arrived/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49091/ocover.jpg?token=3f2d2243485a51d548a6dc14c577006d8c11d8e7&ttl=1796259600&v=1796107245",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tsukiatte agete mo ii ka na",
+   "url": "https://www.mangatown.com/manga/tsukiatte_agete_mo_ii_ka_na/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/30236/ocover.jpg?token=92a4147ace938abcdea1f1e02df33906d2b95ee0&ttl=1796259600&v=1593692049",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kanojo no Carrera",
+   "url": "https://www.mangatown.com/manga/kanojo_no_carrera/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/5639/ocover.jpg?token=2803d1f02c3a912c0865f23337513198ced43e68&ttl=1796259600&v=1333431783",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Utsuranain desu",
+   "url": "https://www.mangatown.com/manga/utsuranain_desu/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/46579/ocover.jpg?token=55b0cb7c775d78762553d5c95ac92cfbe71bc70e&ttl=1796259600&v=1742459455",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Genkai OL Kirigiri Giriko",
+   "url": "https://www.mangatown.com/manga/genkai_ol_kirigiri_giriko/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/48574/ocover.jpg?token=d4d51c6f2580baf3bbdaf6f01dd8e7574fe05cf3&ttl=1796259600&v=1788230305",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Was Ordered to Kill My Favorite",
+   "url": "https://www.mangatown.com/manga/i_was_ordered_to_kill_my_favorite/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49089/ocover.jpg?token=1446f0ae723ab30b1b4c4fda9d8b23c8fc62fdc8&ttl=1796259600&v=1796105997",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "MAD (OOTORI Yuusuke)",
+   "url": "https://www.mangatown.com/manga/mad_ootori_yuusuke/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/47212/ocover.jpg?token=398ce54424bb764d5dad670303aa7c3376891d84&ttl=1796259600&v=1762226903",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Star Martial God Technique",
+   "url": "https://www.mangatown.com/manga/star_martial_god_technique/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/24541/ocover.jpg?token=fb2e4e0e2a539225414ea8f4bfc8e025d60df0a5&ttl=1796259600&v=1796105174",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tasogare Machi Prisoners",
+   "url": "https://www.mangatown.com/manga/tasogare_machi_prisoners/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49031/ocover.jpg?token=d2509a633b39f18574248bf52e582a3a15ce0847&ttl=1796259600&v=1795154921",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Dungeon Crawler Carl",
+   "url": "https://www.mangatown.com/manga/dungeon_crawler_carl/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/47407/ocover.jpg?token=e418daf024cfe1313d4ef0b41eb56a8e0f96d769&ttl=1796259600&v=1769500530",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Mafia Nanny",
+   "url": "https://www.mangatown.com/manga/the_mafia_nanny/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/47114/ocover.jpg?token=7862ec81026ebf52f88625689dca4f7bcbfa2cce&ttl=1796259600&v=1758628790",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Watashi no Kawaii Koneko-chan",
+   "url": "https://www.mangatown.com/manga/watashi_no_kawaii_koneko_chan/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/29473/ocover.jpg?token=f574140a443fd8a937ce565232795e1971ba7e03&ttl=1796259600&v=1571906247",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kippo",
+   "url": "https://www.mangatown.com/manga/kippo/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/15391/ocover.jpg?token=4c6a4a63edbee0c31c1a6ca068f4d2495351eddc&ttl=1796259600&v=1412068745",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "My Comeback as the Youngest Member",
+   "url": "https://www.mangatown.com/manga/my_comeback_as_the_youngest_member/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/47112/ocover.jpg?token=60a4f947e63c7515e0434e16a4aa5fece7dcd3f7&ttl=1796259600&v=1758598220",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Jinrui Kyuusai Game",
+   "url": "https://www.mangatown.com/manga/jinrui_kyuusai_game/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49088/ocover.jpg?token=194bab8409865e005e2219412188a45c1ff26c81&ttl=1796259600&v=1796098907",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Never Mind the Heir, I’ll Focus On ...",
+   "url": "https://www.mangatown.com/manga/never_mind_the_heir_i_ll_focus_on_healing/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/47929/ocover.jpg?token=40707c4643e4383f9d0ebbd57fdd4f8004a7de93&ttl=1796259600&v=1784029564",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "My Simulated Path to Immortality",
+   "url": "https://www.mangatown.com/manga/my_simulated_path_to_immortality/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/49087/ocover.jpg?token=2063950c8424bfa2b5cf1d2a58eb887c8cccc074&ttl=1796259600&v=1796094831",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

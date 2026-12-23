@@ -1,0 +1,41 @@
+{
+ "op": "search",
+ "source": "manganato",
+ "page": 1,
+ "count": 3,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 1689,
+ "json_bytes": 747,
+ "fetch_ms": 0,
+ "parse_ms": 0.67,
+ "items": [
+  {
+   "title": "Villain to Kill",
+   "url": "https://www.manganato.gg/manga/villain-to-kill",
+   "cover": "https://img-r1.2xstorage.com/villain-to-kill.jpg",
+   "latestChapter": "74",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Villain Wants to Live",
+   "url": "https://www.manganato.gg/manga/the-villain-wants-to-live",
+   "cover": "https://img-r1.2xstorage.com/the-villain-wants-to-live.jpg",
+   "latestChapter": "42",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Am the Fated Villain",
+   "url": "https://www.manganato.gg/manga/i-am-the-fated-villain",
+   "cover": "https://img-r1.2xstorage.com/i-am-the-fated-villain.jpg",
+   "latestChapter": "156",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

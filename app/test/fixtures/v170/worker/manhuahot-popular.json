@@ -1,0 +1,158 @@
+{
+ "op": "popular",
+ "source": "manhuahot",
+ "page": 1,
+ "count": 16,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 169974,
+ "json_bytes": 3835,
+ "fetch_ms": 0,
+ "parse_ms": 1.66,
+ "items": [
+  {
+   "title": "HOT",
+   "url": "https://manhuahot.com/manga/deliverance-of-the-counterattack06/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2021/06/55892346._SX318_-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Have To Be A Great Villain",
+   "url": "https://manhuahot.com/manga/i-have-to-be-a-great-villain-21/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2021/10/pic_005-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "HOT",
+   "url": "https://manhuahot.com/manga/s-eize-my-boyfriend-6/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2021/08/Untitled-1-copy-2-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Ni Jiu",
+   "url": "https://manhuahot.com/manga/ni-jiu-09/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2021/09/Untitled-1-copy-3-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "HOT",
+   "url": "https://manhuahot.com/manga/see-you-my-king-15/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2022/08/See-You-My-King-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Desharow Mermaid",
+   "url": "https://manhuahot.com/manga/desharow-mermaid-3/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2023/03/Untitled-1-copy-2-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Don’t Say You Love Me",
+   "url": "https://manhuahot.com/manga/dont-say-you-love-me-23/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2024/11/Dont-Say-You-Love-Me-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "FULL",
+   "url": "https://manhuahot.com/manga/salad-days-tang-liuzang/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2021/05/thumbnail-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Protagonist Just Wants To Falling In Love",
+   "url": "https://manhuahot.com/manga/the-protagonist-just-wants-to-falling-in-love-7/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2022/11/Output1-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "My Beloved Fool",
+   "url": "https://manhuahot.com/manga/my-beloved-fool-13/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2022/10/06-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Expiration Date",
+   "url": "https://manhuahot.com/manga/expiration-date/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Expiration-Date-75x106.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Night Watcher",
+   "url": "https://manhuahot.com/manga/the-night-watcher/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/08/The-Night-Watcher-75x106.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "In the Dark",
+   "url": "https://manhuahot.com/manga/in-the-dark/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/12/In-the-Dark-75x106.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Black Swan",
+   "url": "https://manhuahot.com/manga/black-swan/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Black-Swan-75x106.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Appetite",
+   "url": "https://manhuahot.com/manga/appetite/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Appetite-75x106.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kiss Me If You Can",
+   "url": "https://manhuahot.com/manga/kiss-me-if-you-can/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Kiss-Me-If-You-Can-75x106.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

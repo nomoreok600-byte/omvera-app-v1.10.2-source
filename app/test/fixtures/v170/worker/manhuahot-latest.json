@@ -1,0 +1,104 @@
+{
+ "op": "latest",
+ "source": "manhuahot",
+ "page": 1,
+ "count": 10,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 170950,
+ "json_bytes": 2511,
+ "fetch_ms": 0,
+ "parse_ms": 2.11,
+ "items": [
+  {
+   "title": "Expiration Date",
+   "url": "https://manhuahot.com/manga/expiration-date/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Expiration-Date-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Night Watcher",
+   "url": "https://manhuahot.com/manga/the-night-watcher/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/08/The-Night-Watcher-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "In the Dark",
+   "url": "https://manhuahot.com/manga/in-the-dark/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/12/In-the-Dark-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Black Swan",
+   "url": "https://manhuahot.com/manga/black-swan/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Black-Swan-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Appetite",
+   "url": "https://manhuahot.com/manga/appetite/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Appetite-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kiss Me If You Can",
+   "url": "https://manhuahot.com/manga/kiss-me-if-you-can/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/Kiss-Me-If-You-Can-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "From Daybreak Unto Thee",
+   "url": "https://manhuahot.com/manga/from-daybreak-unto-thee/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/11/From-Daybreak-Unto-Thee-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "HOT",
+   "url": "https://manhuahot.com/manga/s-eize-my-boyfriend-6/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2021/08/Untitled-1-copy-2-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Thanks to My Childhood Friend, I Became a Top Guide",
+   "url": "https://manhuahot.com/manga/thanks-to-my-childhood-friend-i-became-a-top-guide/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2024/09/Thanks-to-My-Childhood-Friend-I-Became-a-Top-Guide-175x238.png",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "A Fruitless Harvest",
+   "url": "https://manhuahot.com/manga/a-fruitless-harvest/",
+   "cover": "https://manhuahot.com/wp-content/uploads/2026/04/A-Fruitless-Harvest-175x238.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

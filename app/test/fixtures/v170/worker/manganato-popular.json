@@ -1,0 +1,410 @@
+{
+ "op": "popular",
+ "source": "manganato",
+ "page": 1,
+ "count": 44,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 207641,
+ "json_bytes": 11523,
+ "fetch_ms": 0,
+ "parse_ms": 9.15,
+ "items": [
+  {
+   "title": "I’m a Saint, but After Falling to the Dark Side I Turned into a Chick!",
+   "url": "https://www.manganato.gg/manga/im-a-saint-but-after-falling-to-the-dark-side-i-turned-into-a-chick",
+   "cover": "https://img-r1.2xstorage.com/thumb/im-a-saint-but-after-falling-to-the-dark-side-i-turned-into-a-chick.webp",
+   "latestChapter": "20.1",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "According to Their Own Instincts",
+   "url": "https://www.manganato.gg/manga/according-to-their-own-instincts",
+   "cover": "https://img-r2.2xstorage.com/thumb/according-to-their-own-instincts.webp",
+   "latestChapter": "35",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Trinity Seven: The Seven Magicians",
+   "url": "https://www.manganato.gg/manga/trinity-seven-the-seven-magicians",
+   "cover": "https://img-r1.2xstorage.com/thumb/trinity-seven-the-seven-magicians.webp",
+   "latestChapter": "167",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Ring ni Kakero",
+   "url": "https://www.manganato.gg/manga/ring-ni-kakero",
+   "cover": "https://img-r2.2xstorage.com/thumb/ring-ni-kakero.webp",
+   "latestChapter": "102",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Teihen Boukensha dakedo Mahou wo Kiwametemiru Koto ni Shita: Munou Skill kara Kami Skill ni Shinka shita \"Mahou Souzou\" to \"Item Sakusei\" de Musou suru",
+   "url": "https://www.manganato.gg/manga/teihen-boukensha-dakedo-mahou-wo-kiwametemiru-koto-ni-shita-munou-skill-kara-kami-skill-ni-shinka-shita-mahou-souzou-to-item-sakusei-de-musou-suru",
+   "cover": "https://img-r1.2xstorage.com/thumb/teihen-boukensha-dakedo-mahou-wo-kiwametemiru-koto-ni-shita-munou-skill-kara-kami-skill-ni-shinka-shita-mahou-souzou-to-item-sakusei-de-musou-suru.webp",
+   "latestChapter": "23.2",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "My Tsundere Girlfriend's Thick Thighs Situation",
+   "url": "https://www.manganato.gg/manga/my-tsundere-girlfriend-s-thick-thighs-situation",
+   "cover": "https://img-r1.2xstorage.com/thumb/my-tsundere-girlfriend-s-thick-thighs-situation.webp",
+   "latestChapter": "5",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "My Aggravating Sovereign",
+   "url": "https://www.manganato.gg/manga/my-aggravating-sovereign",
+   "cover": "https://img-r1.2xstorage.com/thumb/my-aggravating-sovereign.webp",
+   "latestChapter": "140",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Suspect the Actor is Fishing for Me",
+   "url": "https://www.manganato.gg/manga/i-suspect-the-actor-is-fishing-for-me",
+   "cover": "https://img-r1.2xstorage.com/thumb/i-suspect-the-actor-is-fishing-for-me.webp",
+   "latestChapter": "48",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Rai Rai Rai",
+   "url": "https://www.manganato.gg/manga/rai-rai-rai",
+   "cover": "https://img-r2.2xstorage.com/thumb/rai-rai-rai.webp",
+   "latestChapter": "55.1",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tsumiki Ogami's Not-So-Ordinary Life",
+   "url": "https://www.manganato.gg/manga/tsumiki-ogamis-not-so-ordinary-life",
+   "cover": "https://img-r2.2xstorage.com/thumb/tsumiki-ogamis-not-so-ordinary-life.webp",
+   "latestChapter": "123",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Akira Failing in Love",
+   "url": "https://www.manganato.gg/manga/akira-failing-in-love",
+   "cover": "https://img-r2.2xstorage.com/thumb/akira-failing-in-love.webp",
+   "latestChapter": "108",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I, A Tired Office Worker, Start Living Together With A Beautiful Highschool Girl Whom I Met Again After 7 Years",
+   "url": "https://www.manganato.gg/manga/i-a-tired-office-worker-start-living-together-with-a-beautiful-highschool-girl-whom-i-met-again-after-7-years",
+   "cover": "https://img-r2.2xstorage.com/thumb/i-a-tired-office-worker-start-living-together-with-a-beautiful-highschool-girl-whom-i-met-again-after-7-years.webp",
+   "latestChapter": "20",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Parashoppers",
+   "url": "https://www.manganato.gg/manga/parashoppers",
+   "cover": "https://img-r2.2xstorage.com/thumb/parashoppers.webp",
+   "latestChapter": "88",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Sleepy Princess in the Demon Castle",
+   "url": "https://www.manganato.gg/manga/sleepy-princess-in-the-demon-castle",
+   "cover": "https://img-r2.2xstorage.com/thumb/sleepy-princess-in-the-demon-castle.webp",
+   "latestChapter": "461",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Albus Changes the World",
+   "url": "https://www.manganato.gg/manga/albus-changes-the-world",
+   "cover": "https://img-r2.2xstorage.com/thumb/albus-changes-the-world.webp",
+   "latestChapter": "110",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Postman of the Apocalypse",
+   "url": "https://www.manganato.gg/manga/the-postman-of-the-apocalypse",
+   "cover": "https://img-r1.2xstorage.com/thumb/the-postman-of-the-apocalypse.webp",
+   "latestChapter": "45",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Dealing with Mikadono Sisters Is a Breeze",
+   "url": "https://www.manganato.gg/manga/dealing-with-mikadono-sisters-is-a-breeze",
+   "cover": "https://img-r2.2xstorage.com/thumb/dealing-with-mikadono-sisters-is-a-breeze.webp",
+   "latestChapter": "229",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kaiten no Albus",
+   "url": "https://www.manganato.gg/manga/kaiten-no-albus",
+   "cover": "https://img-r2.2xstorage.com/thumb/kaiten-no-albus.webp",
+   "latestChapter": "110",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Re-employment Life With An Unsociable Untalkative Magician",
+   "url": "https://www.manganato.gg/manga/re-employment-life-with-an-unsociable-untalkative-magician",
+   "cover": "https://img-r1.2xstorage.com/thumb/re-employment-life-with-an-unsociable-untalkative-magician.webp",
+   "latestChapter": "36",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Formula for Romance",
+   "url": "https://www.manganato.gg/manga/formula-for-romance",
+   "cover": "https://img-r1.2xstorage.com/thumb/formula-for-romance.webp",
+   "latestChapter": "61",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Martial Peak",
+   "url": "https://www.manganato.gg/manga/martial-peak",
+   "cover": "https://img-r1.2xstorage.com/thumb/martial-peak.webp",
+   "latestChapter": "3862",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tales Of Demons And Gods",
+   "url": "https://www.manganato.gg/manga/tales-of-demons-and-gods",
+   "cover": "https://img-r1.2xstorage.com/thumb/tales-of-demons-and-gods.webp",
+   "latestChapter": "675",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Solo Leveling",
+   "url": "https://www.manganato.gg/manga/solo-leveling",
+   "cover": "https://img-r1.2xstorage.com/thumb/solo-leveling.webp",
+   "latestChapter": "200",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Versatile Mage",
+   "url": "https://www.manganato.gg/manga/versatile-mage",
+   "cover": "https://img-r1.2xstorage.com/thumb/versatile-mage.webp",
+   "latestChapter": "1184",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Apotheosis",
+   "url": "https://www.manganato.gg/manga/apotheosis",
+   "cover": "https://img-r1.2xstorage.com/thumb/apotheosis.webp",
+   "latestChapter": "1301",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Beginning After The End",
+   "url": "https://www.manganato.gg/manga/the-beginning-after-the-end",
+   "cover": "https://img-r2.2xstorage.com/thumb/the-beginning-after-the-end.webp",
+   "latestChapter": "259",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "One Piece",
+   "url": "https://www.manganato.gg/manga/one-piece",
+   "cover": "https://img-r1.2xstorage.com/thumb/one-piece.webp",
+   "latestChapter": "1200",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kimetsu No Yaiba",
+   "url": "https://www.manganato.gg/manga/kimetsu-no-yaiba",
+   "cover": "https://imgs-2.2xstorage.com/thumb/kimetsu-no-yaiba.webp",
+   "latestChapter": "206",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Star Martial God Technique",
+   "url": "https://www.manganato.gg/manga/star-martial-god-technique",
+   "cover": "https://img-r1.2xstorage.com/thumb/star-martial-god-technique.webp",
+   "latestChapter": "910",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Rebirth Of The Urban Immortal Cultivator",
+   "url": "https://www.manganato.gg/manga/rebirth-of-the-urban-immortal-cultivator",
+   "cover": "https://img-r1.2xstorage.com/thumb/rebirth-of-the-urban-immortal-cultivator.webp",
+   "latestChapter": "1108",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Devil Butler",
+   "url": "https://www.manganato.gg/manga/the-devil-butler",
+   "cover": "https://img-r1.2xstorage.com/thumb/the-devil-butler.webp",
+   "latestChapter": "942",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Komi-San Wa Komyushou Desu",
+   "url": "https://www.manganato.gg/manga/komi-san-wa-komyushou-desu",
+   "cover": "https://img-r2.2xstorage.com/thumb/komi-san-wa-komyushou-desu.webp",
+   "latestChapter": "501",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tomo-Chan Wa Onnanoko!",
+   "url": "https://www.manganato.gg/manga/tomo-chan-wa-onnanoko",
+   "cover": "https://imgs-2.2xstorage.com/thumb/tomo-chan-wa-onnanoko.webp",
+   "latestChapter": "953.6",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "A Returner's Magic Should Be Special",
+   "url": "https://www.manganato.gg/manga/a-returner-s-magic-should-be-special",
+   "cover": "https://imgs-2.2xstorage.com/thumb/a-returner-s-magic-should-be-special.webp",
+   "latestChapter": "269",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kingdom",
+   "url": "https://www.manganato.gg/manga/kingdom",
+   "cover": "https://img-r1.2xstorage.com/thumb/kingdom.webp",
+   "latestChapter": "896",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Jujutsu Kaisen",
+   "url": "https://www.manganato.gg/manga/jujutsu-kaisen",
+   "cover": "https://img-r2.2xstorage.com/thumb/jujutsu-kaisen.webp",
+   "latestChapter": "271.5",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Mairimashita! Iruma-Kun",
+   "url": "https://www.manganato.gg/manga/mairimashita-iruma-kun",
+   "cover": "https://img-r2.2xstorage.com/thumb/mairimashita-iruma-kun.webp",
+   "latestChapter": "465",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "My Wife Is A Demon Queen",
+   "url": "https://www.manganato.gg/manga/my-wife-is-a-demon-queen",
+   "cover": "https://imgs-2.2xstorage.com/thumb/my-wife-is-a-demon-queen.webp",
+   "latestChapter": "460",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Onepunch-Man",
+   "url": "https://www.manganato.gg/manga/onepunch-man",
+   "cover": "https://img-r2.2xstorage.com/thumb/onepunch-man.webp",
+   "latestChapter": "235",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Release That Witch",
+   "url": "https://www.manganato.gg/manga/release-that-witch",
+   "cover": "https://img-r1.2xstorage.com/thumb/release-that-witch.webp",
+   "latestChapter": "695",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tokyo Manji Revengers",
+   "url": "https://www.manganato.gg/manga/tokyo-manji-revengers",
+   "cover": "https://imgs-2.2xstorage.com/thumb/tokyo-manji-revengers.webp",
+   "latestChapter": "278.8",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Mousou Telepathy",
+   "url": "https://www.manganato.gg/manga/mousou-telepathy",
+   "cover": "https://img-r1.2xstorage.com/thumb/mousou-telepathy.webp",
+   "latestChapter": "717.8",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Boku No Hero Academia",
+   "url": "https://www.manganato.gg/manga/boku-no-hero-academia",
+   "cover": "https://img-r1.2xstorage.com/thumb/boku-no-hero-academia.webp",
+   "latestChapter": "431",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Mercenary Enrollment",
+   "url": "https://www.manganato.gg/manga/mercenary-enrollment",
+   "cover": "https://img-r1.2xstorage.com/thumb/mercenary-enrollment.webp",
+   "latestChapter": "280",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

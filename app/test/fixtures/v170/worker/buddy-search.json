@@ -1,0 +1,32 @@
+{
+ "op": "search",
+ "source": "buddy",
+ "page": 1,
+ "count": 2,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 24398,
+ "json_bytes": 513,
+ "fetch_ms": 0,
+ "parse_ms": 0.99,
+ "items": [
+  {
+   "title": "Solo Leveling: Ragnarok",
+   "url": "https://manhwabuddy.com/manhwa/solo-leveling-ragnarok/",
+   "cover": "https://manhwabuddy.com/uploads/solo-leveling-ragnarok-cover.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Solo Leveling",
+   "url": "https://manhwabuddy.com/manhwa/solo-leveling/",
+   "cover": "https://manhwabuddy.com/uploads/solo-leveling-cover.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

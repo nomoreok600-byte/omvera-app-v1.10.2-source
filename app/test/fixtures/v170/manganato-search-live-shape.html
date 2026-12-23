@@ -1,0 +1,31 @@
+<!-- LIVE-SHAPE fixture (NOT live-captured): Manganato's
+     /search/story/ endpoint is Cloudflare-challenged from datacenter
+     IPs (curl fails outright, verified 2026-12-02), so no live search
+     HTML could be captured. This file is hand-written in the live
+     shape the parser expects, modelled on the captured latest page
+     (manganato-latest.html): result cards with /manga/<slug> anchors,
+     cover images, "Chapter N" text. It proves the Worker parser +
+     Dart client handle the shape; it does NOT prove the live search
+     page looks like this — the user-phone Worker test is that proof. -->
+<html><body>
+<div class="search-results">
+<div class="genre-item">
+<a href="/manga/villain-to-kill"><img src="https://img-r1.2xstorage.com/villain-to-kill.jpg" alt="Villain to Kill"></a>
+<h3><a href="/manga/villain-to-kill">Villain to Kill</a></h3>
+<a href="/manga/villain-to-kill/chapter-74">Chapter 74</a>
+<span>Action, Adventure</span>
+</div>
+<div class="genre-item">
+<a href="/manga/the-villain-wants-to-live"><img src="https://img-r1.2xstorage.com/the-villain-wants-to-live.jpg" alt="The Villain Wants to Live"></a>
+<h3><a href="/manga/the-villain-wants-to-live">The Villain Wants to Live</a></h3>
+<a href="/manga/the-villain-wants-to-live/chapter-42">Chapter 42</a>
+<span>Fantasy, Drama</span>
+</div>
+<div class="genre-item">
+<a href="/manga/i-am-the-fated-villain"><img src="https://img-r1.2xstorage.com/i-am-the-fated-villain.jpg" alt="I Am the Fated Villain"></a>
+<h3><a href="/manga/i-am-the-fated-villain">I Am the Fated Villain</a></h3>
+<a href="/manga/i-am-the-fated-villain/chapter-156">Chapter 156</a>
+<span>Fantasy, Action</span>
+</div>
+</div>
+</body></html>

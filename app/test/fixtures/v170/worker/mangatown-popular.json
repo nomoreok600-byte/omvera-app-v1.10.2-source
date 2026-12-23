@@ -1,0 +1,284 @@
+{
+ "op": "popular",
+ "source": "mangatown",
+ "page": 1,
+ "count": 30,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 93510,
+ "json_bytes": 9064,
+ "fetch_ms": 0,
+ "parse_ms": 6.93,
+ "items": [
+  {
+   "title": "Tales of Demons and Gods",
+   "url": "https://www.mangatown.com/manga/tales_of_demons_and_gods_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/18607/ocover.jpg?token=f74bbe285fd575cab23aaca4a9d5b99ef8f71667&ttl=1796259600&v=1796088586",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Shokugeki no Soma",
+   "url": "https://www.mangatown.com/manga/shokugeki_no_soma/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/12114/ocover.jpg?token=d7e5e96ce92a496ad5eb6036df02f9ed16959a6a&ttl=1796259600&v=1545891970",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Jujutsu Kaisen",
+   "url": "https://www.mangatown.com/manga/jujutsu_kaisen_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/29763/ocover.jpg?token=23ddb432c5cfc3a9a303f93ef1c191f139d46a03&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Black Clover",
+   "url": "https://www.mangatown.com/manga/black_clover_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/17375/ocover.jpg?token=a2c9db97d8975eda72cb807f81c5a51614ba4430&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tensei Shitara Slime Datta Ken",
+   "url": "https://www.mangatown.com/manga/tensei_shitara_slime_datta_ken_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/18003/ocover.jpg?token=231bb3ef1fa0cbe0139bb5c4e37ebb0345b63d3e&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tate no Yuusha no Nariagari",
+   "url": "https://www.mangatown.com/manga/tate_no_yuusha_no_nariagari_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/15063/ocover.jpg?token=5ee3b8b9b47a0cefcd9e6972420097b9542a7f24&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Fairy Tail",
+   "url": "https://www.mangatown.com/manga/fairy_tail/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/246/ocover.jpg?token=8db543b8f2b88290611a8cce5fa200f40eb3a65b&ttl=1796259600&v=1558499289",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Shingeki no Kyojin",
+   "url": "https://www.mangatown.com/manga/shingeki_no_kyojin_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/8886/ocover.jpg?token=3b867c6ef3d98cb033ebb21febaa867578f77ad6&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Spy X Family",
+   "url": "https://www.mangatown.com/manga/spy_x_family_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/32140/ocover.jpg?token=d8996db5ba2fd75311a7887964fcd5da4701126f&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Goblin Slayer",
+   "url": "https://www.mangatown.com/manga/goblin_slayer/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/22705/ocover.jpg?token=3da37de52b150435874c36468b4ea5512dd6bf0c&ttl=1796259600&v=1547087845",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Bleach",
+   "url": "https://www.mangatown.com/manga/bleach_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/9/ocover.jpg?token=1e20523101fe053499750742e1d4250fbacab4cd&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Onepunch-Man",
+   "url": "https://www.mangatown.com/manga/onepunch_man_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/11912/ocover.jpg?token=e7d40796c74b46727375e1a4b3edd08b4b3a5f18&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The New Gate",
+   "url": "https://www.mangatown.com/manga/the_new_gate/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/15600/ocover.jpg?token=08c03a97eb9abbfc0a6a2f1ba7b4b68db7bfa861&ttl=1796259600&v=1558498338",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Mushoku Tensei - Isekai Ittara Honki...",
+   "url": "https://www.mangatown.com/manga/mushoku_tensei_isekai_ittara_honki_dasu_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/15229/ocover.jpg?token=aeb5a972061ba7d3a40f703c67ec169d611513d5&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tower of God",
+   "url": "https://www.mangatown.com/manga/tower_of_god/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/8207/ocover.jpg?token=1236f7dbf2c3e89955012eaec9796f2b08687b4d&ttl=1796259600&v=1590394270",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "One Piece",
+   "url": "https://www.mangatown.com/manga/one_piece_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/106/ocover.jpg?token=4c5f8d66a747ef8d8e50f40cdcfd54e572e91316&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Mato Seihei no Slave",
+   "url": "https://www.mangatown.com/manga/mato_seihei_no_slave/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/31416/ocover.jpg?token=404d315295de2744a99bed14e0a82f43fe6bcf8c&ttl=1796259600&v=1570866930",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Gamer",
+   "url": "https://www.mangatown.com/manga/the_gamer/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/13739/ocover.jpg?token=161d93c2a4bd61e91074b9fe9e6a5de1979ff85e&ttl=1796259600&v=1544426479",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Komi-san wa Komyushou Desu",
+   "url": "https://www.mangatown.com/manga/komi_san_wa_komyushou_desu_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/19391/ocover.jpg?token=e1bf55249f3704d6a9c8416d30e663d5409c8ae0&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Blue Lock",
+   "url": "https://www.mangatown.com/manga/blue_lock_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/32439/ocover.jpg?token=decd63485fba39566c058ddd0002b076d767101b&ttl=1796259600&v=1796148912",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Battle Through the Heavens",
+   "url": "https://www.mangatown.com/manga/battle_through_the_heavens/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/14764/ocover.jpg?token=7c03ad6151555fddaabf06e7e73e8a546258c48d&ttl=1796259600&v=1544429622",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Re:Monster",
+   "url": "https://www.mangatown.com/manga/re_monster_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/14821/ocover.jpg?token=4012c52f98a3e8363c919bbe833ecef303aed97f&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Berserk",
+   "url": "https://www.mangatown.com/manga/berserk/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/176/ocover.jpg?token=a911c672c3bbab61d3c647b6c94b1e5ae2ed74f1&ttl=1796259600&v=1543566718",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Star Martial God Technique",
+   "url": "https://www.mangatown.com/manga/star_martial_god_technique/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/24541/ocover.jpg?token=fb2e4e0e2a539225414ea8f4bfc8e025d60df0a5&ttl=1796259600&v=1796105174",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Tsuki ga Michibiku Isekai Douchuu",
+   "url": "https://www.mangatown.com/manga/tsuki_ga_michibiku_isekai_douchuu_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/18857/ocover.jpg?token=0f577fec7015a35d749cc483bb3950f63d2397fa&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Monster Musume no Iru Nichijou",
+   "url": "https://www.mangatown.com/manga/monster_musume_no_iru_nichijou/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/11110/ocover.jpg?token=aa38bf781804763f1e8030bbeba00c42b7ae6979&ttl=1796259600&v=1548837206",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Kingdom",
+   "url": "https://www.mangatown.com/manga/kingdom/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/8198/ocover.jpg?token=49a944ba4d0ee8e4737d9c1e485b6231f72f9854&ttl=1796259600&v=1550218157",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Nanatsu no Taizai",
+   "url": "https://www.mangatown.com/manga/nanatsu_no_taizai_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/11925/ocover.jpg?token=42cd994e7b6f76d7aa76b1fc9302ce35c3272961&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Arifureta Shokugyou de Sekai Saikyou",
+   "url": "https://www.mangatown.com/manga/arifureta_shokugyou_de_sekai_saikyou/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/21107/ocover.jpg?token=57b1b6587444aef078b1703e999089b907e39405&ttl=1796259600&v=1543485130",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Martial Peak",
+   "url": "https://www.mangatown.com/manga/martial_peak/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/29452/ocover.jpg?token=c038f536b13a9b2d680207e613ce5bf0a3fc84e6&ttl=1796259600&v=1544169105",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

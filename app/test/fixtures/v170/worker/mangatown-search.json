@@ -1,0 +1,194 @@
+{
+ "op": "search",
+ "source": "mangatown",
+ "page": 1,
+ "count": 20,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 51638,
+ "json_bytes": 6381,
+ "fetch_ms": 0,
+ "parse_ms": 3.27,
+ "items": [
+  {
+   "title": "Naruto dj - ReSpica",
+   "url": "https://www.mangatown.com/manga/naruto_dj_respica/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/22417/ocover.jpg?token=239722d9db7b96a5edbb00b55cc07c49f62a20d8&ttl=1796259600&v=1464595268",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto",
+   "url": "https://www.mangatown.com/manga/naruto_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/8/ocover.jpg?token=c181c0ef62de11c1fa6d2600ea7427158787d883&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Kuchi to Kuchi g...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_kuchi_to_kuchi_ga_fureta_dake/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/35593/ocover.jpg?token=0b15ec2559553e47b7ae34ef56b25eb3c79dea97&ttl=1796259600&v=1596544176",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Boruto: Naruto Next Generati...",
+   "url": "https://www.mangatown.com/manga/boruto_naruto_next_generations_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/22077/ocover.jpg?token=d7a8190eb0db2cada31e3b1ac0976c673dfd0a31&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Golden Days",
+   "url": "https://www.mangatown.com/manga/naruto_dj_golden_days/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/24887/ocover.jpg?token=76547a15754aacf467c0814f5d9a2345782c8826&ttl=1796259600&v=1547192496",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Syasuke",
+   "url": "https://www.mangatown.com/manga/naruto_dj_syasuke/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/24931/ocover.jpg?token=4b2ab088a351cc03af514c93149e0e9269549337&ttl=1796259600&v=1480299719",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Uzumaki Ninjutsu...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_uzumaki_ninjutsu_chou_kakairu_hen/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/25059/ocover.jpg?token=c976457cf9daf4d71f944cee5399086cd11a6c03&ttl=1796259600&v=1481265252",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Ijippari Holy Ni...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_ijippari_holy_night/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/25251/ocover.jpg?token=091ec435ac039fb181302ad39a063bb55562a873&ttl=1796259600&v=1482721298",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Family Wedding",
+   "url": "https://www.mangatown.com/manga/naruto_dj_family_wedding/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/27207/ocover.jpg?token=622b997613697f8137a65f2f2242fcc1217041f8&ttl=1796259600&v=1494399959",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - RE: so long",
+   "url": "https://www.mangatown.com/manga/naruto_dj_re_so_long/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/36808/ocover.jpg?token=e7e570c329b1d3b336f78a0fc770309ab26ef6d7&ttl=1796259600&v=1990",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Personal Space I...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_personal_space_invading_distance/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/38474/ocover.jpg?token=2b95029ea8bfdf037ffedf3c84d0809c6bec7f37&ttl=1796259600&v=1990",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Konoha Yuukaku J...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_konoha_yuukaku_jihen/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/43325/ocover.jpg?token=c4f37498072b0cf118736466786dc8db7343f95a&ttl=1796259600&v=0",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto: Konoha Shinden - Yuk...",
+   "url": "https://www.mangatown.com/manga/naruto_konoha_shinden_yukemuri_ninpouchou/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/43333/ocover.jpg?token=a771a136b2b2c5d41f4b04ddef7ddc47a3fbed52&ttl=1796259600&v=1667288197",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Seishun Kyousou ...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_seishun_kyousou_kyouku_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/43293/ocover.jpg?token=7aed2ae8755d17bce8b124ae7739644bb20d39ce&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto: Sasuke Retsuden - Uc...",
+   "url": "https://www.mangatown.com/manga/naruto_sasuke_retsuden_uchiha_no_matsuei_to_tenkyu_no_hoshikuzu/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/43294/ocover.jpg?token=26e052dde35abaa4ad96187087b080e682624222&ttl=1796259600&v=1666685505",
+   "latestChapter": "",
+   "status": "Completed",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Saki Yuku Akari ...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_saki_yuku_akari_e/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/43862/ocover.jpg?token=76354912d94f7a9387d3983bc2abc39b5c5905db&ttl=1796259600&v=0",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Rinjin no Shoshi...",
+   "url": "https://www.mangatown.com/manga/naruto_dj_rinjin_no_shoshitsu/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/44872/ocover.jpg?token=1fe2bbb6306fab4f18c890cab5957b728224c946&ttl=1796259600&v=0",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Love Love Lovers",
+   "url": "https://www.mangatown.com/manga/naruto_dj_love_love_lovers/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/44256/ocover.jpg?token=db35e2d4478ac40abb16275593682bbd8b149a2e&ttl=1796259600&v=0",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Naruto dj - Coming Out",
+   "url": "https://www.mangatown.com/manga/naruto_dj_coming_out/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/45343/ocover.jpg?token=538e0bc0e3dbf304a21d194c7a2abc33bd6426be&ttl=1796259600&v=0",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "RENGE TO NARUTO!",
+   "url": "https://www.mangatown.com/manga/renge_to_naruto_1/",
+   "cover": "https://fmcdn.mangahere.com/store/manga/45346/ocover.jpg?token=07983dda57a4cbd4686b11d6088804e0a5369df2&ttl=1796259600&v=1796010995",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

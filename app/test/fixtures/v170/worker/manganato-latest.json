@@ -1,0 +1,293 @@
+{
+ "op": "latest",
+ "source": "manganato",
+ "page": 1,
+ "count": 31,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 210254,
+ "json_bytes": 8925,
+ "fetch_ms": 0,
+ "parse_ms": 13.35,
+ "items": [
+  {
+   "title": "Crossing Destiny's Veil",
+   "url": "https://www.manganato.gg/manga/crossing-destiny-s-veil",
+   "cover": "https://img-r1.2xstorage.com/thumb/crossing-destiny-s-veil.webp",
+   "latestChapter": "74",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Diet Warrior",
+   "url": "https://www.manganato.gg/manga/diet-warrior",
+   "cover": "https://img-r1.2xstorage.com/thumb/diet-warrior.webp",
+   "latestChapter": "48",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Corrupt Official Hides the Status Window",
+   "url": "https://www.manganato.gg/manga/corrupt-official-hides-the-status-window",
+   "cover": "https://img-r1.2xstorage.com/thumb/corrupt-official-hides-the-status-window.webp",
+   "latestChapter": "50",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Wo Zhen Mei Xiang Chongsheng A",
+   "url": "https://www.manganato.gg/manga/wo-zhen-mei-xiang-chongsheng-a",
+   "cover": "https://img-r1.2xstorage.com/thumb/wo-zhen-mei-xiang-chongsheng-a.webp",
+   "latestChapter": "101",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Accidentally Summoned to Another World, I’ll Live a Peaceful Slow Life with the Goddess’s Blessing",
+   "url": "https://www.manganato.gg/manga/accidentally-summoned-to-another-world-ill-live-a-peaceful-slow-life-with-the-goddesss-blessing",
+   "cover": "https://img-r1.2xstorage.com/thumb/accidentally-summoned-to-another-world-ill-live-a-peaceful-slow-life-with-the-goddesss-blessing.webp",
+   "latestChapter": "4",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Reikoku Koushaku wa Azarashi-hime ni Shuuchakuchuu",
+   "url": "https://www.manganato.gg/manga/reikoku-koushaku-wa-azarashi-hime-ni-shuuchakuchuu",
+   "cover": "https://img-r1.2xstorage.com/thumb/reikoku-koushaku-wa-azarashi-hime-ni-shuuchakuchuu.webp",
+   "latestChapter": "40",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "When Cinderella's Magic Fades Away",
+   "url": "https://www.manganato.gg/manga/when-cinderella-s-magic-fades-away",
+   "cover": "https://img-r2.2xstorage.com/thumb/when-cinderella-s-magic-fades-away.webp",
+   "latestChapter": "115",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Heika Kondo wa Watashi ga Sodatemasu",
+   "url": "https://www.manganato.gg/manga/heika-kondo-wa-watashi-ga-sodatemasu",
+   "cover": "https://img-r1.2xstorage.com/thumb/heika-kondo-wa-watashi-ga-sodatemasu.webp",
+   "latestChapter": "85",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I'm Fine, Thank You, And You?",
+   "url": "https://www.manganato.gg/manga/i-m-fine-thank-you-and-you",
+   "cover": "https://img-r2.2xstorage.com/thumb/i-m-fine-thank-you-and-you.webp",
+   "latestChapter": "88",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "May I Destroy Them? The Pure-White Saintess Vows Revenge",
+   "url": "https://www.manganato.gg/manga/may-i-destroy-them-the-pure-white-saintess-vows-revenge",
+   "cover": "https://img-r1.2xstorage.com/thumb/may-i-destroy-them-the-pure-white-saintess-vows-revenge.webp",
+   "latestChapter": "36",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Reincarnated as a Monster in a Game World, and Picked Up the Heroine Who Was My Oshi in My Previous Life",
+   "url": "https://www.manganato.gg/manga/i-reincarnated-as-a-monster-in-a-game-world-and-picked-up-the-heroine-who-was-my-oshi-in-my-previous-life",
+   "cover": "https://img-r2.2xstorage.com/thumb/i-reincarnated-as-a-monster-in-a-game-world-and-picked-up-the-heroine-who-was-my-oshi-in-my-previous-life.webp",
+   "latestChapter": "14.1",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Weakest Tamer Began a Journey to Pick up Trash",
+   "url": "https://www.manganato.gg/manga/the-weakest-tamer-began-a-journey-to-pick-up-trash",
+   "cover": "https://img-r1.2xstorage.com/thumb/the-weakest-tamer-began-a-journey-to-pick-up-trash.webp",
+   "latestChapter": "32.2",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I'm Just Caught Up in my Life in Another World",
+   "url": "https://www.manganato.gg/manga/i-m-just-caught-up-in-my-life-in-another-world",
+   "cover": "https://img-r1.2xstorage.com/thumb/i-m-just-caught-up-in-my-life-in-another-world.webp",
+   "latestChapter": "7.3",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The Corrupted Paladin Is Obsessed With Me",
+   "url": "https://www.manganato.gg/manga/the-corrupted-paladin-is-obsessed-with-me",
+   "cover": "https://img-r1.2xstorage.com/thumb/the-corrupted-paladin-is-obsessed-with-me.webp",
+   "latestChapter": "38",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Dead Account",
+   "url": "https://www.manganato.gg/manga/dead-account",
+   "cover": "https://img-r2.2xstorage.com/thumb/dead-account.webp",
+   "latestChapter": "158",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Trinity Seven: The Seven Magicians",
+   "url": "https://www.manganato.gg/manga/trinity-seven-the-seven-magicians",
+   "cover": "https://img-r1.2xstorage.com/thumb/trinity-seven-the-seven-magicians.webp",
+   "latestChapter": "164",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The World's Strongest Witch",
+   "url": "https://www.manganato.gg/manga/the-world-s-strongest-witch",
+   "cover": "https://img-r1.2xstorage.com/thumb/the-world-s-strongest-witch.webp",
+   "latestChapter": "50",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Beatrice",
+   "url": "https://www.manganato.gg/manga/beatrice",
+   "cover": "https://img-r1.2xstorage.com/thumb/beatrice.webp",
+   "latestChapter": "160",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The karma from confessing is just too much?!",
+   "url": "https://www.manganato.gg/manga/the-karma-from-confessing-is-just-too-much",
+   "cover": "https://img-r1.2xstorage.com/thumb/the-karma-from-confessing-is-just-too-much.webp",
+   "latestChapter": "2",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Hunting Companions",
+   "url": "https://www.manganato.gg/manga/hunting-companions",
+   "cover": "https://img-r1.2xstorage.com/thumb/hunting-companions.webp",
+   "latestChapter": "2",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Dig It",
+   "url": "https://www.manganato.gg/manga/dig-it",
+   "cover": "https://img-r2.2xstorage.com/thumb/dig-it.webp",
+   "latestChapter": "16.5",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "From Ditched to Happily Hitched! Do You Regret It? Who Cares!",
+   "url": "https://www.manganato.gg/manga/from-ditched-to-happily-hitched-do-you-regret-it-who-cares",
+   "cover": "https://img-r1.2xstorage.com/thumb/from-ditched-to-happily-hitched-do-you-regret-it-who-cares.webp",
+   "latestChapter": "18",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Am I Actually the Strongest?",
+   "url": "https://www.manganato.gg/manga/am-i-actually-the-strongest",
+   "cover": "https://img-r2.2xstorage.com/thumb/am-i-actually-the-strongest.webp",
+   "latestChapter": "161",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Even the Student Council Has Its Holes!",
+   "url": "https://www.manganato.gg/manga/even-the-student-council-has-its-holes",
+   "cover": "https://img-r1.2xstorage.com/thumb/even-the-student-council-has-its-holes.webp",
+   "latestChapter": "193",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Alya Sometimes Hides Her Feelings In Russian",
+   "url": "https://www.manganato.gg/manga/alya-sometimes-hides-her-feelings-in-russian",
+   "cover": "https://img-r2.2xstorage.com/thumb/alya-sometimes-hides-her-feelings-in-russian.webp",
+   "latestChapter": "94",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Return of theBlossoming Blade",
+   "url": "https://www.manganato.gg/manga/return-of-theblossoming-blade",
+   "cover": "https://storage.waitst.com/thumb/return-of-theblossoming-blade.webp",
+   "latestChapter": "191",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "On A Deserted Island With Beautiful Sisters",
+   "url": "https://www.manganato.gg/manga/on-a-deserted-island-with-beautiful-sisters",
+   "cover": "https://img-r1.2xstorage.com/thumb/on-a-deserted-island-with-beautiful-sisters.webp",
+   "latestChapter": "51",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Indestructible Body Of Vajra Of The Village Leader",
+   "url": "https://www.manganato.gg/manga/indestructible-body-of-vajra-of-the-village-leader",
+   "cover": "https://img-r1.2xstorage.com/thumb/indestructible-body-of-vajra-of-the-village-leader.webp",
+   "latestChapter": "76",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Have A Hall Of Heroic Souls",
+   "url": "https://www.manganato.gg/manga/i-have-a-hall-of-heroic-souls",
+   "cover": "https://img-r1.2xstorage.com/thumb/i-have-a-hall-of-heroic-souls.webp",
+   "latestChapter": "70",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Like Someone in Love",
+   "url": "https://www.manganato.gg/manga/like-someone-in-love",
+   "cover": "https://img-r1.2xstorage.com/thumb/like-someone-in-love.webp",
+   "latestChapter": "65",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "I Was Supposed to Have Killed My Husband",
+   "url": "https://www.manganato.gg/manga/i-was-supposed-to-have-killed-my-husband",
+   "cover": "https://img-r1.2xstorage.com/thumb/i-was-supposed-to-have-killed-my-husband.webp",
+   "latestChapter": "36",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}

@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="en" class="theme-black">
+<head>
+    <meta charset="utf-8" />
+    <meta name="theme-color" content="#1f1f1f" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes, viewport-fit=cover" />
+    <meta name="description" content="Search results for naruto on nhentai. 2,132 free hentai manga and doujinshi found. " />
+    <meta name="csrf-token" content="MnEsdHY1jhXUFSQfOYXDzImEXHNcpzGTrEy8YcrT">
+    <title>naruto - nhentai Search Results </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans:400,400i,700" />
+    <link rel="stylesheet" href="/css/main_style.min.css?4" />
+        <style>/* Thumbnail loader + natural-size images + title placement.
+   Added 2026-07-09. Inlined into layouts/app.blade.php <head> (Cloudflare caches
+   /css/*.css for 30d and ignores ?ver, so a linked file can't be updated reliably).
+   Revert: remove the inlined <style> block in app.blade.php + delete this file,
+   and restore views from resources/views/_backup_thumb-loader_2026-07-09/. */
+
+/* Card wrapper is the positioning context for the title. */
+.gallery, .gallery-favorite { position: relative; }
+
+/* Base .thumb: just a positioning context, NO fixed height. After the image loads
+   this wraps the image at its NATURAL size, so the title sticks right under the
+   actual image (each card can be a different height — that's intended). */
+.thumb{ position:relative; display:block; width:100%; }
+
+/* ---------------- GRID thumbnails (home / search / results / popular) ----------------
+   WHILE loading only: reserve a 140% box + show the spinner, because the <img> is a
+   1x1 transparent gif until the lazyload script swaps in the real src. */
+.gallery .cover .thumb:has(> img.lazyload){
+  height:0;
+  padding-bottom:140%;
+  overflow:hidden;
+  background:#1a1a1a;
+  border-radius:5px 5px 0 0;
+}
+.gallery .cover .thumb:has(> img.lazyload) > img{
+  position:absolute !important;
+  top:0 !important; left:0 !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  margin:0 !important;
+  object-fit:contain !important;
+  z-index:2 !important;
+  background:transparent !important;
+}
+/* AFTER load: the pre-existing app.blade.php rule
+   `.gallery .cover img{position:static;width:100%;height:auto}` renders the image at
+   its real size; .thumb has no height so it wraps the image and .caption (top:100%)
+   sits flush under the ACTUAL image — no gap, no zoom, natural per-image size. */
+
+/* ---------------- READER page thumbnails (/g/ page) ----------------
+   Keep uniform boxes (inline padding-bottom from the real page dims) + fill + spinner. */
+.thumb-container .gallerythumb{ display:block; width:100%; }
+.thumb-container .thumb{
+  height:0;
+  overflow:hidden;
+  background:#1a1a1a;
+  border-radius:4px;
+}
+.thumb-container .thumb > img{
+  position:absolute !important;
+  top:0 !important; left:0 !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  margin:0 !important;
+  object-fit:contain !important;
+  z-index:2 !important;
+  background:transparent !important;
+}
+
+/* ---------------- Spinner (shown only while a .lazyload image is present) ---------------- */
+.thumb::before{
+  content:"";
+  position:absolute; top:50%; left:50%;
+  width:42px; height:42px; margin:-21px 0 0 -21px; z-index:1;
+  border-radius:50%;
+  background:conic-gradient(#ed2553, transparent 70%);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 0);
+          mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 0);
+  animation:thumbspin .9s linear infinite;
+}
+@keyframes thumbspin{ to{ transform:rotate(360deg) } }
+/* hide the spinner once the image has loaded (no .lazyload child left) */
+.thumb:not(:has(> img.lazyload))::before{ display:none; }
+
+/* ---------------- Title + pagination ---------------- */
+/* Title (caption): flush under the image, no gap. Explicit px (root is 14px). */
+.gallery .caption, .gallery-favorite .caption{
+  top:100% !important;
+  margin-top:0 !important;
+  font-size:14px;
+  line-height:15px;
+}
+/* Pagination in explicit px (was 1.3em = 18.2px on a 14px root). */
+.pagination{ font-size:18px !important; }
+
+/* Gallery page: fade-out shadow over the collapsed page-thumbnail grid, sitting just
+   above the View More / View All buttons to hint there's more. It's a ::before on
+   #show-more-container, which JS toggles display:none once everything is shown — so the
+   fade auto-disappears when the grid is fully expanded. Container bg is #1f1f1f. */
+#show-more-container{ position:relative; }
+#show-more-container::before{
+  content:"";
+  position:absolute;
+  left:0; right:0;
+  bottom:100%;
+  height:170px;
+  z-index:5;             /* above the reader thumbnail images (z-index:2) */
+  pointer-events:none;
+  background:linear-gradient(to bottom,
+    rgba(31,31,31,0)    0%,
+    rgba(31,31,31,0.55) 55%,
+    rgba(31,31,31,0.9)  85%,
+    #1f1f1f            100%);
+}
+
+/* ---------------- Native comments (gallery page) — matches nhentai.net design ---------------- */
+#comment-post-container{ text-align:center; }
+#comment-post-container h3{ font-size:18px; margin:0 0 12px; font-weight:700; color:#fff; }
+#comment-post-container .color-icon{ color:#ed2553; }
+#comment-post-container textarea{ width:85%; max-width:720px; height:90px; margin-bottom:8px; padding:10px; border:0; border-radius:3px; outline:0; -webkit-appearance:none; background:#363636; color:#fff; font-family:inherit; font-size:14px; resize:vertical; box-sizing:border-box; }
+#comment-post-container textarea::placeholder{ color:#8a8a8a; }
+#comment-post-container .button{ display:inline-block; background:#ed2553; color:#fff; font-weight:700; border:0; border-radius:5px; padding:9px 22px; font-size:14px; cursor:pointer; }
+#comment-post-container .button:hover{ background:#d41d47; }
+#comment-post-container p{ color:#bbb; font-size:14px; }
+#comment-post-container .login-comment{ color:inherit; text-decoration:underline; }
+.comment-flash{ background:#1e5c2e; color:#d9f5df; padding:8px 12px; border-radius:5px; margin:0 auto 12px; max-width:720px; font-size:14px; }
+.comment-error{ color:#ff6b81; font-size:13px; margin-bottom:6px; }
+
+#comments{ text-align:left; }
+.comment{ display:flex; text-align:left; margin-bottom:10px; padding:8px; overflow:hidden; }
+.comment .avatar{ display:inline-block; position:relative; width:50px; height:50px; overflow:hidden; margin-right:10px; border-radius:100%; flex-shrink:0; background:#1a1a1a; }
+.comment .avatar img{ object-fit:cover; object-position:50% 50%; width:100%; height:100%; }
+.comment-content{ flex:1; min-width:0; }
+.comment-meta{ display:flex; align-items:center; gap:8px; margin-bottom:3px; }
+.comment-meta .author{ font-weight:700; color:#fff; font-size:14px; }
+.comment-meta .time{ color:#888; font-size:12px; }
+.comment-delete{ margin-left:auto; line-height:1; }
+.comment-delete button{ background:none; border:0; color:#777; cursor:pointer; padding:2px 6px; font-size:13px; }
+.comment-delete button:hover{ color:#ff6b81; }
+.comment-body{ color:#ddd; font-size:14px; line-height:1.5; white-space:pre-wrap; word-break:break-word; }
+.comment-empty{ color:#fff; font-weight:700; font-size:15px; padding:8px; text-align:center; }
+
+/* ===== User menu: avatar dropdown (desktop) / flat grouped list (mobile) ===== */
+.menu.right .usermenu { position: relative; }
+.menu.right .usermenu-toggle { cursor: pointer; }
+.menu.right .usermenu-av { border-radius: 50%; vertical-align: middle; }
+.menu.right .usermenu-caret { font-size: 10px; margin-left: 5px; opacity: .6; }
+.menu.right .usermenu-list { display: none; list-style: none; margin: 0; padding: 0; }
+.menu.right .usermenu-label { display: none; }
+
+/* Desktop (>600px): dropdown panel anchored to the avatar */
+@media (min-width: 601px) {
+  .menu.right .usermenu-list {
+    position: absolute; right: 0; top: 100%; min-width: 190px;
+    background: #383838; border-radius: 3px; z-index: 6;
+    box-shadow: 0 0 30px rgba(0,0,0,.5); text-align: left; padding: 5px 0;
+  }
+  .menu.right .usermenu.open .usermenu-list { display: block; }
+  .menu.right .usermenu-list li { width: 100%; }
+  .menu.right .usermenu-list li a {
+    display: block; width: 100%; height: auto; padding: 0 16px;
+    line-height: 2.5; white-space: nowrap;
+  }
+  .menu.right .usermenu-list li a:hover { background: #525252; }
+  .menu.right .usermenu.open .usermenu-caret { transform: rotate(180deg); }
+}
+
+/* Blue / light theme dropdown surfaces to match the rest of the site */
+html.theme-blue .menu.right .usermenu-list { background: #2e3c4a; }
+html.theme-blue .menu.right .usermenu-list li a:hover { background: #3c4f61; }
+html.theme-light .menu.right .usermenu-list { background: #fff; }
+html.theme-light .menu.right .usermenu-list li a { color: #333; }
+html.theme-light .menu.right .usermenu-list li a:hover { background: #f0f0f0; }
+
+/* Mobile (<=600px): no dropdown — items sit flat in the hamburger overlay, grouped */
+@media (max-width: 600px) {
+  .menu.right .usermenu-list { display: block; }
+  .menu.right .usermenu-caret { display: none; }
+  .menu.right .usermenu-toggle { pointer-events: none; }
+  .menu.right .usermenu-av { width: 28px; height: 28px; }
+  .menu.right .usermenu-label {
+    display: block; padding: 10px 0 2px; font-size: 11px;
+    text-transform: uppercase; letter-spacing: .08em; opacity: .45;
+  }
+  /* let the taller authed menu fully expand on phones (was clipped at 370px) */
+  nav .collapse.open { max-height: 1200px; }
+}
+
+/* Eager (above-the-fold) homepage thumbnails: load straight from HTML (no JS gate).
+   width/height attrs reserve the aspect ratio so there's no layout shift; dark bg
+   while the image decodes, matching the lazy .thumb box. Added 2026-07-15. */
+.gallery .cover .thumb > img.thumb-eager{
+  display:block; width:100%; height:auto; margin:0;
+  border-radius:5px 5px 0 0; background:#1a1a1a;
+}
+/* Eager thumbs carry no .lazyload class, so the generic
+   `.thumb:not(:has(> img.lazyload))::before{display:none}` rule above was killing their
+   spinner outright — the first (most visible) row had NO loading indicator, it just popped
+   in. Show the spinner while an eager image is still downloading; the inline onload adds
+   .is-loaded the moment it decodes, which hides it again. The spinner is a positioned
+   ::before painting over the static <img>, so it MUST be hidden on load or it would sit on
+   top of the finished image. onerror also adds .is-loaded once fallbacks are exhausted, so a
+   permanently broken thumb stops spinning instead of hanging forever. Added 2026-07-16. */
+.gallery .cover .thumb:has(> img.thumb-eager)::before{ display:block; }
+.gallery .cover .thumb:has(> img.thumb-eager.is-loaded)::before{ display:none; }
+</style><!--     <link rel="stylesheet" href="/css/styles.6ed04e7cdecd.css" /> -->
+    <link rel="icon" href="/favicon-v3.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96-v3.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48-v3.png">
+    <link rel="shortcut icon" href="/favicon-v3.ico">
+    <link rel="manifest" href="/manifest.json?v=5">
+    <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon-v3.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="nhentai">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css" />
+    <link rel="canonical" href="https://nhentai.to/search?q=naruto" />
+    
+    <style>
+    /* Search bar — theme aware */
+    .theme-black .search input { background-color: #363636 !important; color: #fff !important; }
+    .theme-blue  .search input { background-color: #33424f !important; color: #fff !important; }
+    .search input::placeholder { color: #8a8a8a !important; }
+    /* Footer — theme aware (base .footer-menu is hard-coded to the black theme) */
+    .theme-blue .footer-menu { background: #2a3744 !important; }
+    /* Trending-search dropdown under the nav search */
+    .search { position: relative; }
+    .search-trending { position: absolute; top: 100%; left: 0; right: 40px; margin-top: 3px; background: #2b2b2b; border-radius: 0 0 8px 8px; box-shadow: 0 10px 26px rgba(0,0,0,.55); z-index: 60; display: none; overflow: hidden; }
+    .theme-blue .search-trending { background: #2a3744; }
+    .search-trending .st-head { padding: 10px 14px 7px; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: #8a8a8a; font-weight: 700; }
+    .search-trending a { display: flex; align-items: center; gap: 11px; padding: 11px 14px; color: #e6e6e6; text-decoration: none; font-size: 14px; border-top: 1px solid rgba(255,255,255,.04); }
+    .search-trending a:hover { background: #3a3a3a; }
+    .theme-blue .search-trending a:hover { background: #3d5064; }
+    .search-trending a .st-ic { color: #8a8a8a; font-size: 12px; min-width: 15px; text-align: center; }
+    /* Gallery card layout — natural image flow */
+    .gallery .cover {
+        padding: 0 !important;
+        display: block !important;
+        overflow: visible !important;
+        position: relative !important;
+        border-radius: 5px;
+    }
+    .gallery .cover img {
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        display: block !important;
+        border-radius: 5px 5px 0 0;
+    }
+    .gallery .caption {
+        position: absolute !important;
+        top: 100% !important;
+        left: 0 !important;
+        right: 0 !important;
+        border-radius: 0 0 5px 5px;
+        transition: box-shadow 0.2s ease;
+    }
+    .gallery {
+        margin-bottom: 44px !important;
+        overflow: visible !important;
+    }
+    .gallery:hover {
+        z-index: 20 !important;
+    }
+    .gallery:hover .caption {
+        box-shadow: 0 6px 16px rgba(0,0,0,.5) !important;
+    }
+    /* NEW badge */
+    .new-badge {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 15;
+        background: #ed2553;
+        color: #fff;
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        padding: 2px 6px;
+        border-radius: 0 0 4px 0;
+        text-transform: uppercase;
+        pointer-events: none;
+    }
+    .notification-top-bar {
+  height: 45px;
+  line-height: 45px;
+  width: 100%;
+  background: #ed2553;
+  text-align: center;
+  color: #FFFFFF;
+  font-family: revert;
+  font-weight: 600;
+  font-size: 18px;
+}
+.notification-top-bar p {
+  padding: 0;
+  margin: 0;
+}
+.notification-top-bar p a {
+    padding: 3px 9px;
+    border-radius: 3px;
+    background: #FFF;
+    color: #141716;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+        .color-icon {
+            color: #ed2553;
+        }
+        .nav-bell { position: relative; }
+        .nav-badge {
+            display: inline-block;
+            min-width: 18px;
+            height: 18px;
+            line-height: 18px;
+            padding: 0 5px;
+            margin-left: 2px;
+            border-radius: 9px;
+            background: #ed2553;
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            text-align: center;
+            vertical-align: middle;
+        }
+        nav .menu li.menu-register>a {
+            background-color: #ed2553;
+        }
+        nav .menu li.menu-register>a:hover {
+            background-color: #f15478;
+        }
+        [v-cloak], [v-cloak] * {
+            display: none !important;
+        }
+        nav .menu li img {
+            vertical-align: middle;
+            border-radius: 100%;
+        }
+    </style>
+
+    
+    <link rel="stylesheet" href="https://onlinehentai.org/nhto/style.css" />
+
+    <style>
+    .search-filters { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:0 0 16px; }
+    .search-filters select, .search-filters input, .search-filters button {
+        height:38px; border:0; border-radius:8px; font-size:13px; font-weight:600; outline:0;
+        background:#363636; color:#fff; padding:0 12px;
+    }
+    .theme-blue .search-filters select, .theme-blue .search-filters input { background:#33424f; }
+    .search-filters input[type=number] { width:104px; }
+    .search-filters input[name=exclude] { width:210px; font-weight:400; }
+    .search-filters input::placeholder { color:#8a8a8a; }
+    .search-filters button { background:#ed2553; cursor:pointer; padding:0 18px; }
+    .search-filters button:hover { background:#d41d47; }
+    .search-filters .sf-label { opacity:.6; font-size:12px; text-transform:uppercase; letter-spacing:.5px; margin-right:2px; }
+    .trending-box { max-width:720px; margin:26px auto; text-align:center; }
+    .trending-box h3 { font-size:18px; font-weight:700; margin:0 0 16px; }
+    .trending-tags { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    .trending-tag { display:inline-flex; align-items:center; gap:6px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); color:#e0e0e0; border-radius:20px; padding:8px 16px; font-size:14px; font-weight:600; text-decoration:none; transition:background .12s,border-color .12s,color .12s; }
+    .trending-tag:hover { background:#ed2553; border-color:#ed2553; color:#fff; }
+    .trending-tag .rank { color:#ed2553; font-weight:800; font-size:12px; }
+    .trending-tag:hover .rank { color:#fff; }
+    .search-empty { text-align:center; opacity:.6; padding:20px; }
+    @media (max-width:600px){
+        .search-h1 { font-size:1.05em; }
+        .search-filters { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+    }
+    /* Everything centered as one consistent column (desktop + mobile) */
+    .search-top { text-align:center; }
+    .search-h1 { font-size:1.4em; font-weight:800; margin:4px 0 16px; }
+    .search-filters { justify-content:center; }
+    .search-grid { display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; }
+    @media (max-width:600px) {
+        .search-filters .sf-label { display:none; }
+        .search-filters select, .search-filters input[type=number] { width:100%; min-width:0; }
+        .search-filters input[name=exclude], .search-filters button { grid-column:1 / -1; width:100%; }
+    }
+</style>
+
+    
+    
+        
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E911R4T5DH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-E911R4T5DH');
+</script>
+
+<script data-cfasync="false">!function(){"use strict";for(var t=decodeURI("wd%60andp%5EjZd%5CZZQP_%5DQYUNURVWGLIECONDPP?MCIL:BI;%3C65?%3C/6:0%3Eq%3C,3-%25160-+-%7D%20%20%7Dyyut#t%20v$v!ryz!nQ%7BkrvhrmabcAkh%5Bbfkjaie%5EUbPZYUY%5D%5DIUIJ%5EIIQOOSMP%3CAS%3E%3E9D886=3;=05/-5*(/)'/+1)#%7C%20(yzzvzzv)yp%25x%7Brkj%7Cltfeffggvonih%5D%5C%5Bcba%5CZk%5BSRcW_dPSa%60MN%5DLWKMJITWOJAAKKK:=AGt=tA@@%3C%3Em6%20)94.2*A0%22)#%200!/'z+~$%22A@@ORcbQNh11F54m2CCCCCCCCCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIIIIIIII%5D%5D%5D%5D%5D%5D%5D%5D%5D%5D1$:t/4!%25k*#',*R:%7CvNM7jq74G1ch3%2040;/-%5C)&%22:V'%20Zebp%5C%60yL%7DzA%5B%60MQ-%5DKSXRPUOTAEOO;KL6F85?%3E!/.%3E.?l?/.,8*1,640%205+zm~%25%7C%25~*!qZTTm_qny%7BllxdciptcqcbjkfZl%5DegaiW_T%5E%60P%5BWY%5B,LVYLRTJEMR%3EPDIG_.?CfdZMWGebTGQu)*n38(.I%60/.)!y.%7D++tsv~rrst%20%20%20%7CrvnrtgdnTtnp%5Ec%60bmlgi/#%22UWQbg%5BORO%5D%3CPSJ%5ERPF/EDPAO%3E:L8b01sr~#tMXA?0U_-'17(").replace(/((\x40){2})/g,"$2").split("").map(((t,n)=>{const r=t.charCodeAt(0)-32;return r>=0&&r<95?String.fromCharCode(32+(r+n)%95):t})).join(""),n=[0,9,16,23,29,35,41,47,53,59,65,71,75,79,80,81,91,104,107,110,112,115,123,126,131,134,141,143,149,155,161,174,178,180,181,187,188,190,192,194,197,200,204,208,213,219,226,234,236,243,252,253,253,259,267,269,270,275,277,281,282,283,345,359,360,361,364,370,386,398,399,409,421,423,428,431,433,439,443,448,470,471,474,480,488,494,504,515,539,544,551,558,564,576,584,591,608,613,614,615,621,622,627,632],r=0;r<n.length-1;r++)n[r]=t.substring(n[r],n[r+1]);var o=[n[0],n[1],n[2],n[3],n[4],n[5],n[6],n[7],n[8],n[9],n[10]];o.push(o[1]+n[11]);var e=window,s=e.Math,c=e.Error,i=e.RegExp,u=e.document,l=e.navigator,h=e.Uint8Array;r=[n[12],o[7],n[13]+o[8],n[14]+o[8],n[15],n[16],n[17],n[18],n[19],n[20],n[21]];const a=n[22]+o[10],C={2:a+n[23],15:a+n[23],9:a+o[4],16:a+o[4],10:a+o[3],17:a+o[3],19:a+n[24],20:a+n[24],21:a+n[24]},f=n[25]+o[10],I={2:o[2],15:o[2],9:o[4],16:o[4],10:o[3],17:o[3],5:n[26],7:n[26],19:n[24],20:n[24],21:n[24]},d={15:n[27],16:n[28],17:n[29],19:o[6],20:o[6],21:o[6]},v=n[30],D=v+n[31],E=v+o[7],w=n[32]+o[1]+n[33],g=n[34],p=g+(o[1]+n[35]),y=g+o[11],P=g+(o[11]+n[36]),B=[n[37],n[38],n[39],n[40],n[41],n[42],n[43],n[44],n[45],n[46]],b=n[47],A={0:n[48],1:n[49]};class m extends c{constructor(t,o=0,s){super(t+(s?n[50]+s:n[51])),this[r[0]]=A[o],e.Object.setPrototypeOf(this,m.prototype)}}function M(t,r,o){try{return n[52],t()}catch(t){if(r)return r(t)}}const O=t=>{const[o]=t.split(n[54]);let[e,s,c]=((t,n)=>{let[r,o,...e]=t.split(n);return o=[o,...e].join(n),[r,o,!!e.length]})(t,n[55]);c&&M((()=>{throw new m(n[56])}),typeof handleException===n[53]?t=>{null===handleException||void 0===handleException||handleException(t)}:undefined);const u=new i(n[57]+o+n[58],n[59]),[l,...h]=e.replace(u,n[51]).split(n[60]);return{protocol:o,origin:e,[r[1]]:l,path:h.join(n[60]),search:s}},S=n[61],R=[[97,122],[65,90],[48,57]],z=n[62],U=(t,n)=>s.floor(s.random()*(n-t+1))+t;function Z(t){let r=n[51];for(let n=0;n<t;n++)r+=S.charAt(s.floor(s.random()*S.length));return r}const x=()=>{const t=B[U(0,B.length-1)],r=U(0,1)?U(1,999999):(t=>{let r=n[51];for(let n=0;n<t;n++)r+=e.String.fromCharCode(U(97,122));return r})(U(2,6));return t+n[63]+r},L=(t,r)=>(null==t?void 0:t.length)?t.split(n[64]).map((t=>{const o=t.indexOf(n[63])+1,e=t.slice(0,o),s=t.slice(o);return e+r(s)})).join(n[64]):n[51],Q=(t,r)=>{const{search:o,origin:c}=O(t),i=o?o.split(n[64]):[],[u,l]=((t,n)=>{const r=[],o=[];return t.forEach((t=>{t.indexOf(n)>-1?o.push(t):r.push(t)})),[r,o]})(i,v);if(!u.length)return t;const h=((t,n)=>{const r=[],o=U(t,n);for(let t=0;t<o;t++)r.push(x());return r})(...i.length>4?[0,2]:[5,9]),a=n[65]+r;u.indexOf(a)<0&&u.push(a);const C=(t=>{const n=[...t];let r=n.length;for(;0!==r;){const t=s.floor(s.random()*r);r--,[n[r],n[t]]=[n[t],n[r]]}return n})([...u,...h]);let f=((t,r)=>{const o=(t=>{let n=t%71387;return()=>n=(23251*n+12345)%71387})((t=>t.split(n[51]).reduce(((t,n)=>31*t+n.charCodeAt(0)&33554431),19))(t)),s=(c=r,L(c,e.decodeURIComponent)).split(n[51]).map((t=>((t,n)=>{const r=t.charCodeAt(0);for(const t of R){const[o,s]=t;if(r>=o&&r<=s){const t=s-o+1,c=o+(r-o+n())%t;return e.String.fromCharCode(c)}}return t})(t,o))).join(n[51]);var c;return t+n[64]+(t=>L(t,e.encodeURIComponent))(s)})(Z(U(2,6))+n[63]+Z(U(2,6)),C.join(n[64]));return l.length>0&&(f+=n[64]+l.join(n[64])),c+n[55]+f},T=()=>{const t=new i(D+n[66]).exec(e.location.href),r=t?+t[1]:null;return null!=r?r:e.Date.now()},W=new i(n[68]);function k(t){const r=function(){const t=new i(E+n[67]).exec(e.location.href);return t&&t[1]?t[1]:null}();return r?t.replace(W,n[69]+r+n[60]):t}function G(){if(l){const t=/Mac/.test(l.userAgent)&&l[z]>2,n=/iPhone|iPad|iPod/.test(l.userAgent);return t||n}return!1}function K(){return l&&/android/i.test(l.userAgent)}const N=o[0];function _(){return n[72]+o[9]in e||n[73]+o[9]in e||n[74]+o[9]+n[75]in e||M((()=>!!(e[N]||l[N]||u.documentElement.getAttribute(N))),(()=>!1))||n[76]in e||n[77]in e||n[78]in e||n[79]in e||n[32]+o[0]+n[80]+o[5]+n[81]in u||(G()||K())&&l&&/Mobi/i.test(l.userAgent)&&!function(){try{return u.createEvent(n[70]),n[71]in u.documentElement}catch(t){return!1}}()||function(){var t;const r=n[82],o=n[83],s=n[84],c=n[85],u=n[86];let h=!1;var a,C;return l&&e[r]&&(K()||G())&&(h=l[z]<2&&new i(n[87]).test(l[o]),G()&&(h=h&&(a=null!==(t=l[s])&&void 0!==t?t:n[51],C=n[88],!(a.indexOf(C)>-1))&&e[r][c]<32&&!!e[r][u])),h}()}const j=n[90];function q(){if((t=>{const[o]=(t=>{let o;try{if(o=e[t],!o)return[!1,o];const s=n[32]+t+n[89];return o[r[2]](s,s),o[r[3]](s)!==s?[!1,o]:(o[r[4]](s),[!0])}catch(t){return[!1,o,t]}})(t);return o})(n[92]))try{const t=localStorage[r[3]](j);return[t?e.JSON.parse(t):null,!1]}catch(t){return[null,!0]}return[null,!0]}function J(t,r,o){let e=(/https?:\/\//.test(t)?n[51]:n[93])+t;return r&&(e+=n[60]+r),o&&(e+=n[55]+o),e}const Y=(()=>{var t;const[o,s]=q();if(!s){const s=null!==(t=function(t){if(!t)return null;const r={};return e.Object.keys(t).forEach((o=>{const s=t[o];(function(t){const r=null==t?void 0:t[0],o=null==t?void 0:t[1];return typeof r===n[91]&&e.isFinite(+o)&&o>e.Date.now()})(s)&&(r[o]=s)})),r}(o))&&void 0!==t?t:{};localStorage[r[2]](j,e.JSON.stringify(s))}return{get:t=>{const[n]=q();return null==n?void 0:n[t]},set:(t,n,o)=>{const c=[n,e.Date.now()+1e3*o],[i]=q(),u=null!=i?i:{};u[t]=c,s||localStorage[r[2]](j,e.JSON.stringify(u))}}})(),V=($=Y,(t,n)=>{const{[r[1]]:o,path:e,search:s}=O(t),c=$.get(o);if(c)return[J(c[0],e,s),!1];if((null==n?void 0:n[r[5]])&&n[r[6]]){const{[r[1]]:t}=O(n[r[5]]);if(t!==o)return $.set(o,n[r[5]],n[r[6]]),[J(n[r[5]],e,s),!0]}return[t,!1]});var $;const F=[1,3,6,5,8,9,10,11,12,13,14,18,22],X=n[94],H=n[95];class tt{constructor(t,n,o){this.t=t,this.o=n,this.i=o,this.u=u.currentScript,this.l=t=>this.h.then((n=>n&&n[r[7]](this.C(t)))),this.I=t=>h.from(e.atob(t),(t=>t.charCodeAt(0))),this.v=t=>0!=+t,this.h=this.D(),this[r[8]]=this.p(),e[w]=this[r[8]],e[P]=Q}in(t){!this.v(t)||e[f+I[t]]||e[C[t]]||this.P(t)}P(t){this.l(t).then((r=>{e[y+I[t]]=this.o;const s=this.B(),i=d[t],l=V(k(r))[0];if(i){const r=n[96]+i,l=u.querySelector(o[5]+n[97]+r+n[98]);if(!l)throw new c(n[99]+t);const h=l.getAttribute(r).trim();e.Object.keys(l.dataset).forEach((t=>{const r=l.dataset[t],o=n[96]+t;t.slice(-2)===b&&(l.removeAttribute(o),s.setAttribute(o,r))})),l.removeAttribute(r),s.setAttribute(r,h)}s.src=l,u.head.appendChild(s)}))}p(){return e[p]={},e.Promise[r[9]](F.map((t=>this.l(t).then((n=>{e[p][t]=n?k(n):void 0}))))).then((()=>!0))}C(t){const r=l?l.userAgent:n[51],o=e.location.hostname||n[51],s=e.innerHeight,c=e.innerWidth,i=sessionStorage?1:0,h=u.cookie?u.cookie.length:0,a=this.A(),C=_()?1:0;return[s,c,i,T(),0,t,o.slice(0,100),h,a,r.slice(0,15),C].join(n[100])}A(){const t=(new e.Date)[H]();return!t||t>720||t<-720?0:720+t}D(){const t=e.WebAssembly&&e.WebAssembly.instantiate;return t?t(this.I(this.t),{}).then((({[r[10]]:t})=>{const{memory:o,[r[7]]:s}=t.exports,c=new e.TextEncoder,i=new e.TextDecoder(n[101]);return{[r[7]]:t=>{const n=c.encode(t),r=new h(o.buffer,0,n.length);r.set(n);const e=r.byteOffset+n.length,u=s(r,n.length,e),l=new h(o.buffer,e,u);return i.decode(l)}}})):e.Promise.resolve(null)}B(){const t=u.createElement(o[5]);return e.Object.assign(t.dataset,{[X]:n[102]},this.u?this.u.dataset:{}),t.async=!0,t}}const nt=(t,n,r,o)=>{const s=new tt(t,n,r);e[o]=t=>s.in(t)};nt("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","15","1.1.62-st","bzyxwk")}();</script>
+<script data-cfasync="false" data-clbaid="" async src="//earmuffpostnasalrisotto.com/bn.js" onerror="bzyxwk(16)" onload="bzyxwk(16)"></script>
+
+
+</head>
+
+<body>
+<nav role="navigation">
+    <a class="logo" href="/go">
+        <img src="/img/logo.svg" alt="logo" width="46" height="30">
+    </a>
+    <form role="search" action="/search/" class="search">
+        <input type="search" name="q" value="naruto" autocapitalize="none" autocomplete="off" required /><button type="submit" class="btn btn-primary btn-square"><i class="fa fa-search fa-lg"></i></button>
+        <div id="search-trending" class="search-trending"></div>
+    </form>
+    <button type="button" class="btn btn-secondary btn-square" id="hamburger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+    </button>
+    <div class="collapse">
+        <ul class="menu left">
+            <li class="desktop "><a href="/random/">Random</a></li>
+            <li class="desktop "><a href="/tags/">Tags</a></li>
+            <li class="desktop "><a href="/artists/">Artists</a></li>
+            <li class="desktop "><a href="/characters/">Characters</a></li>
+            <li class="desktop "><a href="/parodies/">Parodies</a></li>
+            <li class="desktop "><a href="/groups/">Groups</a></li>
+            <li class="desktop"><a href="https://hentairead.moe/">Hentairead</a></li>
+            
+            
+            <li class="desktop"><a href="https://hanime.moe/">Hanime</a></li>
+            <li class="dropdown">
+                <button class="btn btn-secondary btn-square" type="button" id="dropdown"><i
+                        class="fa fa-chevron-down"></i></button>
+                <ul class="dropdown-menu">
+                    <li><a href="/random/">Random</a></li>
+                    <li><a href="/tags/">Tags</a></li>
+                    <li><a href="/artists/">Artists</a></li>
+                    <li><a href="/characters/">Characters</a></li>
+                    <li><a href="/parodies/">Parodies</a></li>
+                    <li><a href="/groups/">Groups</a></li>
+                    <li><a href="https://hentairead.moe/">Hentairead</a></li>
+                    
+                    <li><a href="https://hanime.moe/">Hanime</a></li>
+                </ul>
+            </li>
+        </ul>
+        <ul class="menu right">
+                            <li class="menu-sign-in">
+                    <a href="/login/?next=/"><i class="fa fa-sign-in-alt"></i> Sign in</a>
+                </li>
+                <li class="menu-register">
+                    <a href="/register/"><i class="fa fa-edit"></i> Register</a>
+                </li>
+                                </ul>
+    </div>
+</nav>
+
+<style>
+/* Advertiser-supplied gradient. The solid is a fallback for anything that cannot
+   do linear-gradient, and is also the colour at the 0% stop. */
+#nb-band{display:block;background:#BD2CFC;
+  background:linear-gradient(90deg,rgba(189,44,252,1) 0%,rgba(223,174,232,1) 74%);
+  border-bottom:1px solid rgba(0,0,0,.22);text-decoration:none}
+/* Darken the whole gradient on hover. A solid hover colour would wipe it out. */
+#nb-band:hover{filter:brightness(.94)}
+#nb-band .nbb-in{max-width:1200px;margin:0 auto;height:50px;padding:0 12px;
+  display:flex;align-items:center;justify-content:center;gap:12px}
+/* TEXT IS DARK ON PURPOSE. The bar's content is centred, and at the centre the
+   gradient has already run most of the way to the pale #DFAEE8 end -- white text
+   there measures ~1.9:1 contrast, i.e. unreadable. Near-black plum is >8:1 across
+   the middle of the bar and still ~4.6:1 against the vivid purple end. */
+#nb-band .nbb-ic{flex:none;width:24px;height:24px;border-radius:3px;background:#1b0726;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:13px;line-height:1}
+#nb-band .nbb-copy{color:#1b0726;font-size:13.5px;font-weight:600;letter-spacing:.02em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nb-band .nbb-cta{flex:none;background:#1b0726;border-radius:3px;padding:7px 15px;color:#fff;
+  font-size:12px;font-weight:700;white-space:nowrap}
+#nb-band:hover .nbb-cta{background:#000}
+#nb-band .nbb-m{display:none}
+@media (max-width:600px){
+  #nb-band .nbb-in{gap:8px;padding:0 8px}
+  #nb-band .nbb-d{display:none}
+  #nb-band .nbb-m{display:inline}
+  #nb-band .nbb-copy{font-size:12px}
+  #nb-band .nbb-cta{padding:5px 10px;font-size:11px}
+}
+/* At 320px (iPhone SE / older Android) the mobile line overflows its box by a few
+   px and the ellipsis eats the end of the hook. Shave the type and gaps rather
+   than shortening the copy again. */
+@media (max-width:360px){
+  #nb-band .nbb-in{gap:6px;padding:0 6px}
+  #nb-band .nbb-copy{font-size:11.5px}
+  #nb-band .nbb-cta{padding:5px 8px;font-size:10.5px}
+}
+</style>
+
+<script>
+/* Popunder suppression for THIS BAR ONLY.
+   ------------------------------------------------------------------
+   The aaaconnect popunder (cluster.aaaconnect.info, near </body>) opens a pop on
+   any click anywhere on the page. On this bar that is actively harmful: the
+   visitor clicks a paid placement, gets a pop thrown at them, and the two ad
+   experiences collide on the one element we most want them to complete.
+
+   So: swallow the event before the popunder can see it, but ONLY when it started
+   inside #nb-band. Every other click on the page is untouched and the popunder
+   behaves exactly as before.
+
+   WHY THIS WORKS -- two things have to be true, and both are:
+   1. window is the FIRST node in the capture path (window > document > ... >
+      target), so a capture listener here sees the event before any handler bound
+      on document or on an element.
+   2. This partial is included just after </nav>; the popunder tags are ~120 lines
+      further down, just before </body>. Our listener is therefore registered
+      first, so among window-capture listeners ours also runs first.
+   stopImmediatePropagation() then halts the event for the entire rest of the path
+   -- including document.onclick / window.onclick style property handlers, which
+   fire later in the same propagation.
+
+   IMPORTANT: this does NOT preventDefault(). The bar's own href is the click's
+   DEFAULT ACTION, performed by the browser after propagation finishes, so
+   whichever /out/ slug the country switch below rendered (ourdream-bar, or
+   paizuri in IN/VN) still opens in its new tab and the click is still tracked.
+
+   If the bar is ever moved BELOW the popunder tags in a layout, this breaks
+   silently -- the popunder would register first and win. Keep it above. */
+(function () {
+    function inBar(node) {
+        while (node && node !== document) {
+            if (node.id === 'nb-band') { return true; }
+            node = node.parentNode;
+        }
+        return false;
+    }
+
+    function guard(e) {
+        if (inBar(e.target)) { e.stopImmediatePropagation(); }
+    }
+
+    /* Cover the whole gesture, not just "click": pop scripts variously hook
+       pointerdown, mousedown and touchstart to get in before the navigation. */
+    var evs = ['pointerdown', 'mousedown', 'mouseup', 'click', 'auxclick',
+               'touchstart', 'touchend'];
+
+    for (var i = 0; i < evs.length; i++) {
+        window.addEventListener(evs[i], guard, true);
+    }
+})();
+</script>
+
+
+<a id="nb-band" href="/out/ai-gf-bar" rel="nofollow sponsored noopener" target="_blank">
+  <span class="nbb-in">
+    <span class="nbb-ic">&#10022;</span>
+    <span class="nbb-copy">
+
+      <span class="nbb-d">Uncensored adult animations in HD -</span>
+      <span class="nbb-m">Uncensored adult animations in HD</span>
+    </span>
+    <span class="nbb-cta">Watch Now! &rsaquo;</span>
+  </span>
+</a>
+
+
+
+<div id="messages">
+
+</div>
+
+
+
+<style>
+.hdr-slot-m{display:block;text-align:center;margin:10px auto}
+.hdr-slot-m a{display:inline-block;line-height:0;width:300px;max-width:100%}
+.hdr-slot-m video{display:block;width:100%;height:auto;aspect-ratio:300/250;border:0;border-radius:4px;background:#000}
+</style>
+
+<div class="hdr-slot-m">
+    <a id="sbx-hdr" href="/out/spicy-box" rel="nofollow sponsored noopener" target="_blank">
+        <video data-src="/ads/spicybox-300x250.mp4"
+               poster="/ads/spicybox-300x250.jpg"
+               width="300" height="250"
+               muted loop playsinline autoplay preload="none"
+               disablepictureinpicture disableremoteplayback
+               aria-label="Sponsored"></video>
+    </a>
+</div>
+
+<script>
+/* Popunder guard -- see note 2 in the comment above. */
+(function () {
+    if (window.__sbxHdrGuard) { return; }
+    window.__sbxHdrGuard = 1;
+
+    function inUnit(node) {
+        while (node && node !== document) {
+            if (node.id === 'sbx-hdr') { return true; }
+            node = node.parentNode;
+        }
+        return false;
+    }
+
+    function guard(e) {
+        if (inUnit(e.target)) { e.stopImmediatePropagation(); }
+    }
+
+    /* Cover the whole gesture, not just "click": pop scripts variously hook
+       pointerdown, mousedown and touchstart to get in before the navigation. */
+    var evs = ['pointerdown', 'mousedown', 'mouseup', 'click', 'auxclick',
+               'touchstart', 'touchend'];
+
+    for (var i = 0; i < evs.length; i++) {
+        window.addEventListener(evs[i], guard, true);
+    }
+})();
+
+/* Lazy load: attach the real src on first run (all screen sizes). */
+(function () {
+    var v = document.querySelector('#sbx-hdr video[data-src]');
+    if (!v) { return; }
+
+    function load() {
+        if (!v.getAttribute('data-src')) { return true; }
+        v.muted = true;
+        v.src = v.getAttribute('data-src');
+        v.removeAttribute('data-src');
+        var p = v.play();
+        /* Autoplay can still be refused; poster remains, so just swallow it. */
+        if (p && p.catch) { p.catch(function () {}); }
+        return true;
+    }
+
+    if (!load() && window.addEventListener) {
+        window.addEventListener('resize', function onResize() {
+            if (load()) { window.removeEventListener('resize', onResize); }
+        });
+    }
+})();
+</script>
+
+
+
+<div id="content">
+         
+    
+</div>    
+    
+            <div class="container search-top">
+    <h1 class="search-h1">2,132 Results for &quot;naruto&quot;</h1>
+
+    
+    <form method="get" action="/search" class="search-filters">
+        <input type="hidden" name="q" value="naruto">
+        <span class="sf-label">Sort</span>
+        <select name="sort">
+            <option value="relevance" selected>Relevance</option>
+            <option value="newest" >Newest</option>
+            <option value="most-favorited" >Most Favorited</option>
+            <option value="most-liked" >Most Liked</option>
+        </select>
+        <select name="lang">
+            <option value="">Any language</option>
+                            <option value="japanese" >Japanese</option>
+                            <option value="english" >English</option>
+                            <option value="chinese" >Chinese</option>
+                            <option value="korean" >Korean</option>
+                    </select>
+        <input type="number" name="min_pages" min="0" placeholder="Min pages" value="">
+        <input type="number" name="max_pages" min="0" placeholder="Max pages" value="">
+        <input type="text" name="exclude" placeholder="Exclude tags (comma sep)" value="">
+        <button type="submit"><i class="fa fa-filter"></i> Apply</button>
+    </form>
+
+        </div>
+
+    <div class="container index-container search-grid">
+                <div class="gallery" data-tags="27 26 38 22 86076 106 29 150 173 76 8080 470 149 1545 359 157 9026 23819 113 79784 17 10197 9">
+            <a href="/g/662310/" class="cover">
+                <div class="thumb">
+    <img class="thumb-eager" width="250" height="350" loading="eager" fetchpriority="high" decoding="async" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/4024514\/thumb.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/4024514\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/4024514\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/4024514\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/4024514\/1.webp&quot;]" alt="[Toshiomaru] Kyonyuu ninja onsen nanpa hen (NARUTO -Naruto-) | 巨乳忍者 温泉搭讪篇 (NARUTO -Naruto-) [Chinese] [倫倫倫个人汉化] [Digital]" src="https://supercdn.site/galleries/4024514/thumb.webp" onload="this.classList.add('is-loaded')" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); } else { this.onerror=null; this.classList.add('is-loaded'); }" />
+</div>
+                <div class="caption">[Toshiomaru] Kyonyuu ninja onsen nanpa hen (NARUTO -Naruto-) | 巨乳忍者 温泉搭讪篇 (NARUTO -Naruto-) [Chinese] [倫倫倫个人汉化] [Digital]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="19 27 604 17 681 9 10726 10725 24">
+            <a href="/g/45996/" class="cover">
+                <div class="thumb">
+    <img class="thumb-eager" width="250" height="356" loading="eager" fetchpriority="high" decoding="async" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/231390\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/231390\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/231390\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/231390\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/231390\/1.webp&quot;]" alt="(Bara no Kouchakai 2) [Uzu-uzu Company (Shishimaru)] R-18 Sasuke x Naruto (Naruto)" src="https://supercdn.site/galleries/231390/thumb.jpg" onload="this.classList.add('is-loaded')" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); } else { this.onerror=null; this.classList.add('is-loaded'); }" />
+</div>
+                <div class="caption">(Bara no Kouchakai 2) [Uzu-uzu Company (Shishimaru)] R-18 Sasuke x Naruto (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="24 27 681 701 2 9 10726 10725">
+            <a href="/g/45583/" class="cover">
+                <div class="thumb">
+    <img class="thumb-eager" width="250" height="345" loading="eager" fetchpriority="high" decoding="async" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/226817\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/226817\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/226817\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/226817\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/226817\/1.webp&quot;]" alt="[Uzu-uzu Company (Shishimaru)] R-18 Kakashi x Naruto (Naruto)" src="https://supercdn.site/galleries/226817/thumb.jpg" onload="this.classList.add('is-loaded')" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); } else { this.onerror=null; this.classList.add('is-loaded'); }" />
+</div>
+                <div class="caption">[Uzu-uzu Company (Shishimaru)] R-18 Kakashi x Naruto (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="85 24 25 50 991 26 19 993 8412 17 4 242 29 33903 9 225 44257">
+            <a href="/g/629205/" class="cover">
+                <div class="thumb">
+    <img class="thumb-eager" width="250" height="350" loading="eager" fetchpriority="high" decoding="async" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/3783798\/thumb.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/3783798\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/3783798\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/3783798\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/3783798\/1.webp&quot;]" alt="[Karakishi Youhei-dan Shinga (Sahara Wataru)] NARUTOP Uchiha-den | NARUTOP - Hand Fan Edition (Boruto) [English] {Doujins.com} [Digital]" src="https://supercdn.site/galleries/3783798/thumb.webp" onload="this.classList.add('is-loaded')" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); } else { this.onerror=null; this.classList.add('is-loaded'); }" />
+</div>
+                <div class="caption">[Karakishi Youhei-dan Shinga (Sahara Wataru)] NARUTOP Uchiha-den | NARUTOP - Hand Fan Edition (Boruto) [English] {Doujins.com} [Digital]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="2 24 26 27 242 65 334 29 9 230 236 74057 74058">
+            <a href="/g/511006/" class="cover">
+                <div class="thumb">
+    <img class="thumb-eager" width="250" height="388" loading="eager" fetchpriority="high" decoding="async" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/2927226\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2927226\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2927226\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2927226\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2927226\/1.webp&quot;]" alt="[Circle Takaya (Takaya N)] Sakura to Naruto no Doujinshi (Naruto)" src="https://supercdn.site/galleries/2927226/thumb.jpg" onload="this.classList.add('is-loaded')" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); } else { this.onerror=null; this.classList.add('is-loaded'); }" />
+</div>
+                <div class="caption">[Circle Takaya (Takaya N)] Sakura to Naruto no Doujinshi (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="24 19 27 73 604 17 1762 681 30 9 62242 67714 67715">
+            <a href="/g/408262/" class="cover">
+                <div class="thumb">
+    <img class="thumb-eager" width="250" height="354" loading="eager" fetchpriority="high" decoding="async" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/2254455\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2254455\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2254455\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2254455\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2254455\/1.webp&quot;]" alt="[crazy crazy room (Bambi.)] Naruto Shouryoujoku Manga (Naruto) [English] [Yuuta&#039;s Blog]" src="https://supercdn.site/galleries/2254455/thumb.jpg" onload="this.classList.add('is-loaded')" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); } else { this.onerror=null; this.classList.add('is-loaded'); }" />
+</div>
+                <div class="caption">[crazy crazy room (Bambi.)] Naruto Shouryoujoku Manga (Naruto) [English] [Yuuta&#039;s Blog]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="2 24 33 27 73 1123 1762 681 169 29 9 43133 67652">
+            <a href="/g/407513/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="350" data-src="https://supercdn.site/galleries/2249360/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/2249360\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2249360\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2249360\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2249360\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2249360\/1.webp&quot;]" alt="(Chou Zennin Shuuketsu 2022) [Nishin Soba (C)] Naruto o Mikiwameta Kekka nano desu! (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Chou Zennin Shuuketsu 2022) [Nishin Soba (C)] Naruto o Mikiwameta Kekka nano desu! (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="2 24 27 73 604 1762 681 156 30 9 62242">
+            <a href="/g/385460/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="362" data-src="https://supercdn.site/galleries/2097104/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/2097104\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2097104\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2097104\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/2097104\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/2097104\/1.webp&quot;]" alt="[BAMBI] naruto ryōjoku manga (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">[BAMBI] naruto ryōjoku manga (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="27 17 10197 9 46596 46597">
+            <a href="/g/356449/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="188" data-src="https://supercdn.site/galleries/1895861/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1895861\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1895861\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1895861\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1895861\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1895861\/1.webp&quot;]" alt="[Negurie] NARUTO Ryoujoku CG Shuu Nerawareta Josei Ninja-tachi (Naruto) [Chinese] [流木个人汉化]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">[Negurie] NARUTO Ryoujoku CG Shuu Nerawareta Josei Ninja-tachi (Naruto) [Chinese] [流木个人汉化]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="750 22 2 59 24 25 27 38 9 230 36794 36795 54787">
+            <a href="/g/352468/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="356" data-src="https://supercdn.site/galleries/1874735/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1874735\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1874735\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1874735\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1874735\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1874735\/1.webp&quot;]" alt="(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="750 22 2 59 24 25 27 38 9 230 36794 36795 54787">
+            <a href="/g/351960/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="356" data-src="https://supercdn.site/galleries/1871006/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1871006\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1871006\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1871006\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1871006\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1871006\/1.webp&quot;]" alt="(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="19 17 27 38 24 36794 36795 750 470 236 106 230 173 9 8080 22">
+            <a href="/g/326941/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="357" data-src="https://supercdn.site/galleries/1721491/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1721491\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1721491\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1721491\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1721491\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1721491\/1.webp&quot;]" alt="(Zennin Shuuketsu 12) [LUNACY (Aika)] Naruto-kun o Genki ni Suru Yubisaki | I used my fingertips to revitalize Naruto-kun (Naruto) [English]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 12) [LUNACY (Aika)] Naruto-kun o Genki ni Suru Yubisaki | I used my fingertips to revitalize Naruto-kun (Naruto) [English]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="27 24 604 25454 37084 73 4435 181 192 8080 1762 681 9 2 129">
+            <a href="/g/313695/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="178" data-src="https://supercdn.site/galleries/1636157/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1636157\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1636157\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1636157\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1636157\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1636157\/1.webp&quot;]" alt="[Kirari (Kinoko)] Shigoto Kara Kaeru to Itsumo Naruto ga Hen na Fuku o Kite Stumble te Iru (Naruto) [Digital]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">[Kirari (Kinoko)] Shigoto Kara Kaeru to Itsumo Naruto ga Hen na Fuku o Kite Stumble te Iru (Naruto) [Digital]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="27 38 24 36794 36795 750 470 236 22 8080 9026 106 230 1545 173 9 2">
+            <a href="/g/304207/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="357" data-src="https://supercdn.site/galleries/1584124/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1584124\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1584124\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1584124\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1584124\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1584124\/1.webp&quot;]" alt="(Zennin Shuuketsu 12) [LUNACY (Aika)] Naruto-kun o Genki ni Suru Yubisaki (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 12) [LUNACY (Aika)] Naruto-kun o Genki ni Suru Yubisaki (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="36794 19 17 36795 133 38 24 22 104 8080 106 99 230 236 27 9">
+            <a href="/g/218995/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="357" data-src="https://supercdn.site/galleries/1163152/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1163152\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163152\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163152\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163152\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163152\/1.webp&quot;]" alt="(Zennin Shuuketsu 4) [LUNACY (Aika)] Naruto-kun Paizuri tte Naani? (Naruto) [English] [TL Anon]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 4) [LUNACY (Aika)] Naruto-kun Paizuri tte Naani? (Naruto) [English] [TL Anon]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="36794 36795 133 38 24 22 104 8080 106 99 230 236 27 9 2">
+            <a href="/g/218994/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="354" data-src="https://supercdn.site/galleries/1163129/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1163129\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163129\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163129\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163129\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1163129\/1.webp&quot;]" alt="(Zennin Shuuketsu 4) [LUNACY (Aika)] Naruto-kun Paizuri tte Naani? (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 4) [LUNACY (Aika)] Naruto-kun Paizuri tte Naani? (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="36794 36795 133 38 24 22 230 236 27 9 2 106">
+            <a href="/g/217917/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="370" data-src="https://supercdn.site/galleries/1158814/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1158814\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1158814\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1158814\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1158814\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1158814\/1.webp&quot;]" alt="(Zennin Shuuketsu 4) [LUNACY (Aika)] Naruto-kun Paizuri tte Naani? (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 4) [LUNACY (Aika)] Naruto-kun Paizuri tte Naani? (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="41964 34204 24 604 73 750 1762 681 27 9 2 41963 45136">
+            <a href="/g/203281/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="362" data-src="https://supercdn.site/galleries/1096955/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1096955\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1096955\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1096955\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1096955\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1096955\/1.webp&quot;]" alt="(Zennin Shuuketsu) [ECP, Nishi no Tora (Asakura, Naruse Kazusa)] Eiga no Naruto to Sasuke ga Kakkoyo Sugite Takamari Sugita Hon (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu) [ECP, Nishi no Tora (Asakura, Naruse Kazusa)] Eiga no Naruto to Sasuke ga Kakkoyo Sugite Takamari Sugita Hon (Naruto)</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="36794 10197 17 36795 133 25 59 38 24 73 22 29 77 230 27 9 750">
+            <a href="/g/198745/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="177" data-src="https://supercdn.site/galleries/1077811/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1077811\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1077811\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1077811\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1077811\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1077811\/1.webp&quot;]" alt="(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto) [Chinese] [沒有漢化]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto) [Chinese] [沒有漢化]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="36794 19 17 36795 25 59 38 24 73 22 29 77 230 750 27 9">
+            <a href="/g/191740/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="177" data-src="https://supercdn.site/galleries/1046986/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/1046986\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1046986\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1046986\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/1046986\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/1046986\/1.webp&quot;]" alt="(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto) [English] [TL Anon]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu 2) [Lunacy (Aika)] Naruto-kun ni Onegai Saretara Kotowarenai (Naruto) [English] [TL Anon]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="6713 10197 17 242 334 38 26 22 935 74 186 27 9 934 32 4 951">
+            <a href="/g/166720/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="360" data-src="https://supercdn.site/galleries/945546/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/945546\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/945546\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/945546\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/945546\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/945546\/1.webp&quot;]" alt="[Algolagnia (Mikoshiro Honnin)] Jadouou 2007 - Naruto (Naruto) [Chinese] [有条色狼汉化]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">[Algolagnia (Mikoshiro Honnin)] Jadouou 2007 - Naruto (Naruto) [Chinese] [有条色狼汉化]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="36856 10197 17 36857 38 24 22 129 750 27 9">
+            <a href="/g/163540/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="358" data-src="https://supercdn.site/galleries/932831/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/932831\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/932831\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/932831\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/932831\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/932831\/1.webp&quot;]" alt="(Zennin Shuuketsu) [Ring memo (Oretto)] Naruto-kun no Ecchi!! (Naruto) [Chinese] [沒有漢化]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu) [Ring memo (Oretto)] Naruto-kun no Ecchi!! (Naruto) [Chinese] [沒有漢化]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="19 17 38 24 129 750 27 9 36856 36857 43 230 236">
+            <a href="/g/150665/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="358" data-src="https://supercdn.site/galleries/881341/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/881341\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/881341\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/881341\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/881341\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/881341\/1.webp&quot;]" alt="(Zennin Shuuketsu) [Ring memo (Oretto)] Naruto-kun no Ecchi!! (Naruto) [English]" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu) [Ring memo (Oretto)] Naruto-kun no Ecchi!! (Naruto) [English]</div>
+            </a>
+        </div>
+                <div class="gallery" data-tags="750 38 24 22 129 27 9 2 230 236 36856 36857">
+            <a href="/g/149997/" class="cover">
+                <div class="thumb">
+    <img is="lazyload-image" class="lazyload" width="250" height="356" data-src="https://supercdn.site/galleries/879000/thumb.jpg" data-fallbacks="[&quot;https:\/\/supercdn.site\/galleries\/879000\/thumb.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/879000\/1t.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/879000\/1t.webp&quot;,&quot;https:\/\/supercdn.site\/galleries\/879000\/1.jpg&quot;,&quot;https:\/\/supercdn.site\/galleries\/879000\/1.webp&quot;]" alt="(Zennin Shuuketsu) [Ring memo (Oretto)] Naruto-kun no Ecchi!! (Naruto)" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]'); if(fb.length){ this.src=fb.shift(); this.dataset.fallbacks=JSON.stringify(fb); this.setAttribute('data-src',this.src); } else { this.onerror=null; }" />
+</div>
+                <div class="caption">(Zennin Shuuketsu) [Ring memo (Oretto)] Naruto-kun no Ecchi!! (Naruto)</div>
+            </a>
+        </div>
+            </div>
+
+    <section class="pagination">
+        <a href="https://nhentai.to/search?q=naruto&amp;page=1" class="page current">1</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=2" class="page ">2</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=3" class="page ">3</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=4" class="page ">4</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=5" class="page ">5</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=6" class="page ">6</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=7" class="page ">7</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=8" class="page ">8</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=9" class="page ">9</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=10" class="page ">10</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=11" class="page ">11</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=12" class="page ">12</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=13" class="page ">13</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=14" class="page ">14</a>
+                                                                        <a href="https://nhentai.to/search?q=naruto&amp;page=88" class="page ">88</a>
+                            <a href="https://nhentai.to/search?q=naruto&amp;page=89" class="page ">89</a>
+                        
+            <a href="https://nhentai.to/search?q=naruto&amp;page=2" class="next" rel="next"><i class="fa fa-chevron-right"></i></a>
+        <a href="https://nhentai.to/search?q=naruto&amp;page=89" class="last"><i class="fa fa-chevron-right"></i><i class="fa fa-chevron-right"></i></a>
+    
+    </section>
+
+</div>
+<script src="/js/combined.1d8cbb9eaccb.js?a=1" type="text/javascript"></script>
+<script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+            navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+    }
+</script>
+<script>
+    // Trending searches dropdown under the nav search box (shows when the box is empty & focused)
+    (function () {
+        var input = document.querySelector('nav .search input[name="q"]');
+        var box = document.getElementById('search-trending');
+        if (!input || !box) return;
+        var loaded = false, data = [];
+        function esc(s) { return String(s).replace(/[<>&"]/g, function (c) { return { '<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;' }[c]; }); }
+        function render() {
+            if (!data.length || input.value.trim()) { box.style.display = 'none'; return; }
+            var top = data.slice(0, 7);
+            var html = '<div class="st-head">Popular searches</div>';
+            top.forEach(function (t) {
+                html += '<a href="/search?q=' + encodeURIComponent(t) + '"><i class="fa fa-search st-ic"></i> ' + esc(t) + '</a>';
+            });
+            box.innerHTML = html;
+            box.style.display = 'block';
+        }
+        input.addEventListener('focus', function () {
+            if (input.value.trim()) return;
+            if (loaded) { render(); return; }
+            fetch('/trending-searches', { headers: { 'Accept': 'application/json' } })
+                .then(function (r) { return r.json(); })
+                .then(function (d) { data = Array.isArray(d) ? d : []; loaded = true; render(); })
+                .catch(function () {});
+        });
+        input.addEventListener('input', function () { if (input.value.trim()) { box.style.display = 'none'; } else if (loaded) { render(); } });
+        document.addEventListener('click', function (e) { if (!e.target.closest('.search')) box.style.display = 'none'; });
+    })();
+</script>
+<script>
+    // Avatar user-menu: dropdown on desktop, flat list on mobile (<=600px it's just a header)
+    (function () {
+        var um = document.getElementById('usermenu');
+        var tg = document.getElementById('usermenu-toggle');
+        if (!um || !tg) return;
+        tg.addEventListener('click', function (e) {
+            if (window.matchMedia('(max-width:600px)').matches) return;
+            e.preventDefault();
+            um.classList.toggle('open');
+            tg.setAttribute('aria-expanded', um.classList.contains('open'));
+        });
+        document.addEventListener('click', function (e) {
+            if (!e.target.closest('#usermenu')) um.classList.remove('open');
+        });
+    })();
+</script>
+
+    <script>
+        N.init();
+    </script>
+
+    <!-- Histats.com  START (hidden counter) -->
+    <a href="/home/" alt="free page hit counter" target="_blank"></a>
+    <img  src="//sstatic1.histats.com/0.gif?4392184" alt="free page hit counter" border="0">
+    <!-- Histats.com  END  -->
+    
+    <!-- whos amung code start  -->
+<div style="display:none;">
+<script id="_waup67">var _wau = _wau || []; _wau.push(["small", "00srr2eyjz", "p67"]);</script><script async src="//waust.at/s.js" type="text/javascript"></script>
+</div>
+<!-- whos amung code end -->
+<div style="text-align:center; margin: 10px auto;">
+    <script data-cfasync="false" async type="text/javascript" src="//aq.jazzistagallop.com/tyhp8rLD9Qeu/53202"></script>
+</div>
+<ul class="footer-menu">
+    <li><a href="/cdn-cgi/l/email-protection#d0b1b4a5bca4a8beb5a4a7bfa2bbbb90b7bdb1b9bcfeb3bfbd">DMCA</a></li>
+    <li><a href="https://nhentai.to/">Nhentai</a></li>
+    <li><a href="https://hentaihaven.xxx/">hentai</a></li>
+    <li><a href="https://supjav.xxx/">Supjav</a></li>
+    <li><a href="https://hitomi.moe/">Hitomila</a></li>
+    <li><a href="https://hentaizilla.com/hentai-comics/">HentaiZilla</a></li>
+    <li><a href="https://noodlemagazine.tv/">Noodlemagazine</a></li>
+    <li><a href="https://3hentai.to/">3hentai</a></li>
+    <li><a href="https://erome.io/">erome</a></li>
+    <li><a href="https://hentaiera.to/">Hentaiera</a></li>
+    <li><a href="https://hentaila.moe/">Hentaila</a></li>
+</ul>
+
+
+
+
+
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false">!function(){"use strict";for(var t=decodeURI("wd%60andp%5EjZd%5CZZQP_%5DQYUNURVWGLIECONDPP?MCIL:BI;%3C65?%3C/6:0%3Eq%3C,3-%25160-+-%7D%20%20%7Dyyut#t%20v$v!ryz!nQ%7BkrvhrmabcAkh%5Bbfkjaie%5EUbPZYUY%5D%5DIUIJ%5EIIQOOSMP%3CAS%3E%3E9D886=3;=05/-5*(/)'/+1)#%7C%20(yzzvzzv)yp%25x%7Brkj%7Cltfeffggvonih%5D%5C%5Bcba%5CZk%5BSRcW_dPSa%60MN%5DLWKMJITWOJAAKKK:=AGt=tA@@%3C%3Em6%20)94.2*A0%22)#%200!/'z+~$%22A@@ORcbQNh11F54m2CCCCCCCCCCCCCCCCCCCCCCCCCCIIIIIIIIIIIIIIIIIIIIIIIIII%5D%5D%5D%5D%5D%5D%5D%5D%5D%5D1$:t/4!%25k*#',*R:%7CvNM7jq74G1ch3%2040;/-%5C)&%22:V'%20Zebp%5C%60yL%7DzA%5B%60MQ-%5DKSXRPUOTAEOO;KL6F85?%3E!/.%3E.?l?/.,8*1,640%205+zm~%25%7C%25~*!qZTTm_qny%7BllxdciptcqcbjkfZl%5DegaiW_T%5E%60P%5BWY%5B,LVYLRTJEMR%3EPDIG_.?CfdZMWGebTGQu)*n38(.I%60/.)!y.%7D++tsv~rrst%20%20%20%7CrvnrtgdnTtnp%5Ec%60bmlgi/#%22UWQbg%5BORO%5D%3CPSJ%5ERPF/EDPAO%3E:L8b01sr~#tMXA?0U_-'17(").replace(/((\x40){2})/g,"$2").split("").map(((t,n)=>{const r=t.charCodeAt(0)-32;return r>=0&&r<95?String.fromCharCode(32+(r+n)%95):t})).join(""),n=[0,9,16,23,29,35,41,47,53,59,65,71,75,79,80,81,91,104,107,110,112,115,123,126,131,134,141,143,149,155,161,174,178,180,181,187,188,190,192,194,197,200,204,208,213,219,226,234,236,243,252,253,253,259,267,269,270,275,277,281,282,283,345,359,360,361,364,370,386,398,399,409,421,423,428,431,433,439,443,448,470,471,474,480,488,494,504,515,539,544,551,558,564,576,584,591,608,613,614,615,621,622,627,632],r=0;r<n.length-1;r++)n[r]=t.substring(n[r],n[r+1]);var o=[n[0],n[1],n[2],n[3],n[4],n[5],n[6],n[7],n[8],n[9],n[10]];o.push(o[1]+n[11]);var e=window,s=e.Math,c=e.Error,i=e.RegExp,u=e.document,l=e.navigator,h=e.Uint8Array;r=[n[12],o[7],n[13]+o[8],n[14]+o[8],n[15],n[16],n[17],n[18],n[19],n[20],n[21]];const a=n[22]+o[10],C={2:a+n[23],15:a+n[23],9:a+o[4],16:a+o[4],10:a+o[3],17:a+o[3],19:a+n[24],20:a+n[24],21:a+n[24]},f=n[25]+o[10],I={2:o[2],15:o[2],9:o[4],16:o[4],10:o[3],17:o[3],5:n[26],7:n[26],19:n[24],20:n[24],21:n[24]},d={15:n[27],16:n[28],17:n[29],19:o[6],20:o[6],21:o[6]},v=n[30],D=v+n[31],E=v+o[7],w=n[32]+o[1]+n[33],g=n[34],p=g+(o[1]+n[35]),y=g+o[11],P=g+(o[11]+n[36]),B=[n[37],n[38],n[39],n[40],n[41],n[42],n[43],n[44],n[45],n[46]],b=n[47],A={0:n[48],1:n[49]};class m extends c{constructor(t,o=0,s){super(t+(s?n[50]+s:n[51])),this[r[0]]=A[o],e.Object.setPrototypeOf(this,m.prototype)}}function M(t,r,o){try{return n[52],t()}catch(t){if(r)return r(t)}}const O=t=>{const[o]=t.split(n[54]);let[e,s,c]=((t,n)=>{let[r,o,...e]=t.split(n);return o=[o,...e].join(n),[r,o,!!e.length]})(t,n[55]);c&&M((()=>{throw new m(n[56])}),typeof handleException===n[53]?t=>{null===handleException||void 0===handleException||handleException(t)}:undefined);const u=new i(n[57]+o+n[58],n[59]),[l,...h]=e.replace(u,n[51]).split(n[60]);return{protocol:o,origin:e,[r[1]]:l,path:h.join(n[60]),search:s}},S=n[61],R=[[97,122],[65,90],[48,57]],z=n[62],U=(t,n)=>s.floor(s.random()*(n-t+1))+t;function Z(t){let r=n[51];for(let n=0;n<t;n++)r+=S.charAt(s.floor(s.random()*S.length));return r}const x=()=>{const t=B[U(0,B.length-1)],r=U(0,1)?U(1,999999):(t=>{let r=n[51];for(let n=0;n<t;n++)r+=e.String.fromCharCode(U(97,122));return r})(U(2,6));return t+n[63]+r},L=(t,r)=>(null==t?void 0:t.length)?t.split(n[64]).map((t=>{const o=t.indexOf(n[63])+1,e=t.slice(0,o),s=t.slice(o);return e+r(s)})).join(n[64]):n[51],Q=(t,r)=>{const{search:o,origin:c}=O(t),i=o?o.split(n[64]):[],[u,l]=((t,n)=>{const r=[],o=[];return t.forEach((t=>{t.indexOf(n)>-1?o.push(t):r.push(t)})),[r,o]})(i,v);if(!u.length)return t;const h=((t,n)=>{const r=[],o=U(t,n);for(let t=0;t<o;t++)r.push(x());return r})(...i.length>4?[0,2]:[5,9]),a=n[65]+r;u.indexOf(a)<0&&u.push(a);const C=(t=>{const n=[...t];let r=n.length;for(;0!==r;){const t=s.floor(s.random()*r);r--,[n[r],n[t]]=[n[t],n[r]]}return n})([...u,...h]);let f=((t,r)=>{const o=(t=>{let n=t%71387;return()=>n=(23251*n+12345)%71387})((t=>t.split(n[51]).reduce(((t,n)=>31*t+n.charCodeAt(0)&33554431),19))(t)),s=(c=r,L(c,e.decodeURIComponent)).split(n[51]).map((t=>((t,n)=>{const r=t.charCodeAt(0);for(const t of R){const[o,s]=t;if(r>=o&&r<=s){const t=s-o+1,c=o+(r-o+n())%t;return e.String.fromCharCode(c)}}return t})(t,o))).join(n[51]);var c;return t+n[64]+(t=>L(t,e.encodeURIComponent))(s)})(Z(U(2,6))+n[63]+Z(U(2,6)),C.join(n[64]));return l.length>0&&(f+=n[64]+l.join(n[64])),c+n[55]+f},T=()=>{const t=new i(D+n[66]).exec(e.location.href),r=t?+t[1]:null;return null!=r?r:e.Date.now()},W=new i(n[68]);function k(t){const r=function(){const t=new i(E+n[67]).exec(e.location.href);return t&&t[1]?t[1]:null}();return r?t.replace(W,n[69]+r+n[60]):t}function G(){if(l){const t=/Mac/.test(l.userAgent)&&l[z]>2,n=/iPhone|iPad|iPod/.test(l.userAgent);return t||n}return!1}function K(){return l&&/android/i.test(l.userAgent)}const N=o[0];function _(){return n[72]+o[9]in e||n[73]+o[9]in e||n[74]+o[9]+n[75]in e||M((()=>!!(e[N]||l[N]||u.documentElement.getAttribute(N))),(()=>!1))||n[76]in e||n[77]in e||n[78]in e||n[79]in e||n[32]+o[0]+n[80]+o[5]+n[81]in u||(G()||K())&&l&&/Mobi/i.test(l.userAgent)&&!function(){try{return u.createEvent(n[70]),n[71]in u.documentElement}catch(t){return!1}}()||function(){var t;const r=n[82],o=n[83],s=n[84],c=n[85],u=n[86];let h=!1;var a,C;return l&&e[r]&&(K()||G())&&(h=l[z]<2&&new i(n[87]).test(l[o]),G()&&(h=h&&(a=null!==(t=l[s])&&void 0!==t?t:n[51],C=n[88],!(a.indexOf(C)>-1))&&e[r][c]<32&&!!e[r][u])),h}()}const j=n[90];function q(){if((t=>{const[o]=(t=>{let o;try{if(o=e[t],!o)return[!1,o];const s=n[32]+t+n[89];return o[r[2]](s,s),o[r[3]](s)!==s?[!1,o]:(o[r[4]](s),[!0])}catch(t){return[!1,o,t]}})(t);return o})(n[92]))try{const t=localStorage[r[3]](j);return[t?e.JSON.parse(t):null,!1]}catch(t){return[null,!0]}return[null,!0]}function J(t,r,o){let e=(/https?:\/\//.test(t)?n[51]:n[93])+t;return r&&(e+=n[60]+r),o&&(e+=n[55]+o),e}const Y=(()=>{var t;const[o,s]=q();if(!s){const s=null!==(t=function(t){if(!t)return null;const r={};return e.Object.keys(t).forEach((o=>{const s=t[o];(function(t){const r=null==t?void 0:t[0],o=null==t?void 0:t[1];return typeof r===n[91]&&e.isFinite(+o)&&o>e.Date.now()})(s)&&(r[o]=s)})),r}(o))&&void 0!==t?t:{};localStorage[r[2]](j,e.JSON.stringify(s))}return{get:t=>{const[n]=q();return null==n?void 0:n[t]},set:(t,n,o)=>{const c=[n,e.Date.now()+1e3*o],[i]=q(),u=null!=i?i:{};u[t]=c,s||localStorage[r[2]](j,e.JSON.stringify(u))}}})(),V=($=Y,(t,n)=>{const{[r[1]]:o,path:e,search:s}=O(t),c=$.get(o);if(c)return[J(c[0],e,s),!1];if((null==n?void 0:n[r[5]])&&n[r[6]]){const{[r[1]]:t}=O(n[r[5]]);if(t!==o)return $.set(o,n[r[5]],n[r[6]]),[J(n[r[5]],e,s),!0]}return[t,!1]});var $;const F=[1,3,6,5,8,9,10,11,12,13,14,18,22],X=n[94],H=n[95];class tt{constructor(t,n,o){this.t=t,this.o=n,this.i=o,this.u=u.currentScript,this.l=t=>this.h.then((n=>n&&n[r[7]](this.C(t)))),this.I=t=>h.from(e.atob(t),(t=>t.charCodeAt(0))),this.v=t=>0!=+t,this.h=this.D(),this[r[8]]=this.p(),e[w]=this[r[8]],e[P]=Q}in(t){!this.v(t)||e[f+I[t]]||e[C[t]]||this.P(t)}P(t){this.l(t).then((r=>{e[y+I[t]]=this.o;const s=this.B(),i=d[t],l=V(k(r))[0];if(i){const r=n[96]+i,l=u.querySelector(o[5]+n[97]+r+n[98]);if(!l)throw new c(n[99]+t);const h=l.getAttribute(r).trim();e.Object.keys(l.dataset).forEach((t=>{const r=l.dataset[t],o=n[96]+t;t.slice(-2)===b&&(l.removeAttribute(o),s.setAttribute(o,r))})),l.removeAttribute(r),s.setAttribute(r,h)}s.src=l,u.head.appendChild(s)}))}p(){return e[p]={},e.Promise[r[9]](F.map((t=>this.l(t).then((n=>{e[p][t]=n?k(n):void 0}))))).then((()=>!0))}C(t){const r=l?l.userAgent:n[51],o=e.location.hostname||n[51],s=e.innerHeight,c=e.innerWidth,i=sessionStorage?1:0,h=u.cookie?u.cookie.length:0,a=this.A(),C=_()?1:0;return[s,c,i,T(),0,t,o.slice(0,100),h,a,r.slice(0,15),C].join(n[100])}A(){const t=(new e.Date)[H]();return!t||t>720||t<-720?0:720+t}D(){const t=e.WebAssembly&&e.WebAssembly.instantiate;return t?t(this.I(this.t),{}).then((({[r[10]]:t})=>{const{memory:o,[r[7]]:s}=t.exports,c=new e.TextEncoder,i=new e.TextDecoder(n[101]);return{[r[7]]:t=>{const n=c.encode(t),r=new h(o.buffer,0,n.length);r.set(n);const e=r.byteOffset+n.length,u=s(r,n.length,e),l=new h(o.buffer,e,u);return i.decode(l)}}})):e.Promise.resolve(null)}B(){const t=u.createElement(o[5]);return e.Object.assign(t.dataset,{[X]:n[102]},this.u?this.u.dataset:{}),t.async=!0,t}}const nt=(t,n,r,o)=>{const s=new tt(t,n,r);e[o]=t=>s.in(t)};nt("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","15","1.1.62-st","ewroxkc")}();</script>
+<script data-cfasync="false" data-clocid="2015694" async src="//crumpetprankerstench.com/on.js" onerror="ewroxkc(15)" onload="ewroxkc(15)"></script>
+
+
+
+
+
+</body>
+</html>

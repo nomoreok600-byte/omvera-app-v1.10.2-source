@@ -1,0 +1,50 @@
+{
+ "op": "latest",
+ "source": "hentaidb",
+ "page": 1,
+ "count": 4,
+ "fetch_ok": true,
+ "source_status": 200,
+ "html_bytes": 2135,
+ "json_bytes": 894,
+ "fetch_ms": 0,
+ "parse_ms": 0.86,
+ "items": [
+  {
+   "title": "Don't Make a Sound",
+   "url": "https://hentaidb.xyz/comics/don-t-make-a-sound-n694973",
+   "cover": "https://hentaidb.xyz/cm/n694973/cover.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Midnight Train",
+   "url": "https://hentaidb.xyz/comics/midnight-train-n694971",
+   "cover": "https://hentaidb.xyz/cm/n694971/cover.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "Summer Homework",
+   "url": "https://hentaidb.xyz/comics/summer-homework-n694965",
+   "cover": "https://hentaidb.xyz/cm/n694965/cover.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  },
+  {
+   "title": "The New Neighbor",
+   "url": "https://hentaidb.xyz/comics/the-new-neighbor-n694950",
+   "cover": "https://hentaidb.xyz/cm/n694950/cover.jpg",
+   "latestChapter": "",
+   "status": "Ongoing",
+   "updatedAgo": "",
+   "genres": []
+  }
+ ]
+}
