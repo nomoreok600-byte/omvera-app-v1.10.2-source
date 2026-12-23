@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v1.7.4: launch-splash background. A raw '#05060F' literal in a
+     layer-list android:drawable attribute is rejected by AAPT2
+     ("incompatible with attribute drawable"), so the color lives
+     here and the launch_background.xml files reference it as
+     @color/splash_background. Keep in sync with XcomixTheme.background. -->
+<resources>
+    <color name="splash_background">#05060F</color>
+</resources>

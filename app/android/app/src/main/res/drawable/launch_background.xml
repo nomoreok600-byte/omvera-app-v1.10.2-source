@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch splash (v1.7.4): the stock white background was the blank
+     white flash users saw on launch. Dark brand background
+     (XcomixTheme.background #05060F) with the XCOMIX logo centered.
+     Shown until the Flutter engine draws its first frame, where the
+     in-app SplashScreen (lib/screens/splash.dart) takes over with
+     the same look. Keep the logo in sync with assets/logo.png. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_background" />
+
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/logo" />
+    </item>
+</layer-list>

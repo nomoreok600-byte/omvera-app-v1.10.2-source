@@ -1,0 +1,41 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+def applyFlutterCompat = { appProj ->
+    def appFlutter = appProj.extensions.findByName("flutter")
+    if (appFlutter != null) {
+        def flutterCompat = [
+            compileSdkVersion: appFlutter.compileSdkVersion,
+            minSdkVersion    : appFlutter.metaClass.respondsTo(appFlutter, "getMinSdkVersion") ? appFlutter.minSdkVersion : 24,
+            targetSdkVersion : appFlutter.targetSdkVersion,
+            ndkVersion       : appFlutter.ndkVersion,
+        ]
+        rootProject.subprojects.each { sub ->
+            if (sub.name != "app" && !sub.hasProperty("flutter")) {
+                sub.ext.flutter = flutterCompat
+            }
+        }
+    }
+}
+
+def appProject = project(":app")
+if (appProject.state.executed) {
+    applyFlutterCompat(appProject)
+} else {
+    appProject.afterEvaluate(applyFlutterCompat)
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
