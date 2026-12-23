@@ -1,0 +1,6 @@
+{
+  "name": "XCOMIX API",
+  "description": "Unified anime streaming aggregator API with 14 providers, AniList search & ID mapping, provider fallback, and interactive API docs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

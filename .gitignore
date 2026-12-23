@@ -1,0 +1,8 @@
+app/android/key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+app/build/
+app/.dart_tool/
